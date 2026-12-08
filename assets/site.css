@@ -435,3 +435,111 @@ ul,ol{margin:0 0 1em}
 @media (max-width:560px){.footer-grid{grid-template-columns:1fr 1fr}.footer-brand,.footer-grid>div:nth-child(4),.footer-family{grid-column:1/-1}}
 @media (max-width:520px){.card.plan dt{flex-direction:column;gap:.1rem}.card.plan dt span:last-child{white-space:normal}}
 .nav a.header-cta{border-radius:999px}
+
+/* =====================================================================
+   Glass refresh (2026-12-08): floating frosted menu bar, frosted cards over photos,
+   pill labels, no stripes between sections. These rules override the ones above.
+   ===================================================================== */
+:root{--glass:rgba(255,255,255,.72);--glass-line:rgba(255,255,255,.65);--glass-dark:rgba(255,255,255,.07);--glass-dark-line:rgba(255,255,255,.15);--blur:blur(18px) saturate(160%);--r-lg:22px}
+
+/* Floating glass menu bar. The navy top bar scrolls away; the bar stays. */
+.site-header{top:-38px;background:transparent;border:0;backdrop-filter:none;-webkit-backdrop-filter:none;margin-bottom:-84px;box-shadow:none}
+.site-header.scrolled{box-shadow:none}
+.site-header>.wrap{width:calc(100% - 24px);margin:10px auto 0;min-height:66px;padding:0 10px 0 20px;background:var(--glass);backdrop-filter:var(--blur);-webkit-backdrop-filter:var(--blur);border:1px solid var(--glass-line);border-radius:20px;box-shadow:0 10px 40px -16px rgba(10,18,35,.45);transition:background .3s,box-shadow .3s}
+.site-header.scrolled>.wrap{background:rgba(255,255,255,.86);box-shadow:0 14px 44px -18px rgba(10,18,35,.55)}
+.topbar{font-size:.8rem}
+.nav a.header-cta{min-height:44px}
+@media (max-width:1040px){
+  .nav{left:12px;right:12px;top:calc(100% + 8px);border:1px solid var(--glass-line);border-radius:20px;background:rgba(255,255,255,.94);backdrop-filter:var(--blur);-webkit-backdrop-filter:var(--blur);box-shadow:0 24px 50px -20px rgba(10,18,35,.5)}
+}
+@media (max-width:640px){.site-header>.wrap{min-height:60px;padding:0 6px 0 14px;border-radius:18px}.site-header{margin-bottom:-78px}}
+
+/* Hero sits under the glass bar */
+.hero{padding-top:calc(84px + clamp(64px,9vw,120px))}
+.hero.hero-slim{padding-top:calc(84px + clamp(52px,7vw,92px))}
+.hero::before{background:radial-gradient(ellipse 70% 60% at 10% 100%,rgba(61,220,132,.16),transparent 60%),radial-gradient(ellipse 60% 50% at 90% 0%,rgba(29,78,216,.18),transparent 60%),var(--ov-dark)}
+.hero::after{display:none}
+.hero-trust{gap:.5rem}
+.hero-trust li{padding:.42rem .85rem .42rem .7rem;border-radius:999px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+
+/* Pill labels */
+.eyebrow,.answer-box .label{gap:8px;padding:.38rem .85rem;border-radius:999px;font-size:.72rem;letter-spacing:.09em;background:rgba(29,78,216,.07);border:1px solid rgba(29,78,216,.16)}
+.eyebrow::before,.answer-box .label::before{width:6px;height:6px;border-radius:50%}
+.on-dark .eyebrow{background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.18);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+
+/* Buttons */
+.btn-primary{background:linear-gradient(135deg,#00894a,#00703a);box-shadow:0 10px 26px -12px rgba(0,112,58,.85),inset 0 1px 0 rgba(255,255,255,.18)}
+.btn-primary:hover{background:linear-gradient(135deg,#007a42,#005f30)}
+.btn-outline{border:1px solid rgba(15,26,46,.18);background:#fff}
+.on-dark .btn-outline{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.3);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+
+/* Answer box: frosted, overlapping the hero photo */
+.answer-wrap{margin-top:-72px}
+.answer-box{border-radius:var(--r-lg);background:rgba(255,255,255,.8);backdrop-filter:blur(24px) saturate(170%);-webkit-backdrop-filter:blur(24px) saturate(170%);border:1px solid rgba(255,255,255,.8);box-shadow:0 30px 70px -30px rgba(10,18,35,.45)}
+.answer-box::before{display:none}
+.answer-box ul{border-top:1px solid rgba(15,26,46,.08)}
+
+/* No stripes between sections */
+.photo::after,.photo-light::after{display:none}
+.site-footer::before{height:3px}
+
+/* Light photo sections show more of the photo, with frosted cards on top */
+.photo-light{background-image:linear-gradient(180deg,rgba(246,248,250,.86),rgba(246,248,250,.74)),var(--bg,var(--none));background-position:center}
+@media (max-width:760px){.photo-light{background-image:linear-gradient(rgba(246,248,250,.86),rgba(246,248,250,.86)),var(--bg,var(--none))}}
+.photo-light .card,.photo-light .faq details,.photo-light .member,.photo-light .blog-card,.photo-light .blog-empty{background:var(--glass);backdrop-filter:var(--blur);-webkit-backdrop-filter:var(--blur);border:1px solid var(--glass-line);box-shadow:0 12px 36px -20px rgba(10,18,35,.35)}
+
+/* Cards: rounder, lighter, no colored top bars */
+.card{border-radius:var(--r-lg);border-color:rgba(15,26,46,.08);box-shadow:0 1px 2px rgba(15,26,46,.04),0 12px 32px -20px rgba(15,26,46,.25)}
+.card-glow,.card.plan{border-top:1px solid rgba(15,26,46,.08);padding-top:28px}
+.photo-light .card-glow,.photo-light .card.plan{border-top-color:var(--glass-line)}
+.card .icon{border-radius:14px;background:linear-gradient(135deg,#e3f5ea,#e4ecfd)}
+.card:hover .icon{background:linear-gradient(135deg,#d3efdf,#d6e2fc)}
+.card.problem .icon{background:linear-gradient(135deg,#fdeee6,#fbe3e3)}
+.card.plan dt span:last-child{color:var(--green)}
+.member,.faq details,.blog-card{border-radius:var(--r-lg)}
+
+/* Frosted cards on dark photo sections */
+.photo .card{background:var(--glass-dark);border:1px solid var(--glass-dark-line);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);box-shadow:none;color:#d3dbe5}
+.photo .card h3{color:#fff}
+.photo .card p{color:#d3dbe5}
+.photo .card .icon{background:rgba(255,255,255,.1);color:var(--green-bright)}
+
+/* Steps as frosted tiles */
+.steps{gap:14px}
+.steps li{padding:1.5rem 1.4rem;border:1px solid var(--glass-dark-line);border-radius:var(--r-lg);background:var(--glass-dark);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+.steps li::before{display:none}
+.section:not(.on-dark) .steps li{border-color:rgba(15,26,46,.08);background:#fff;box-shadow:0 12px 32px -22px rgba(15,26,46,.3)}
+
+/* Stats as frosted tiles */
+.section .stats{gap:16px}
+.section .stats li{padding:1.6rem 1rem;border-radius:var(--r-lg);background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+.section .stats li+li{border-left:1px solid rgba(255,255,255,.16);border-top:1px solid rgba(255,255,255,.16)}
+
+/* Chips */
+.pill-list li{backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
+
+/* Images: glass frame instead of the colored block behind them */
+.split-media figure{padding:10px;border-radius:26px;background:rgba(255,255,255,.55);border:1px solid rgba(15,26,46,.07);box-shadow:0 30px 60px -34px rgba(10,18,35,.45);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+.split-media figure::before{display:none}
+.split-media img{border-radius:18px;box-shadow:none;border:0}
+.on-dark .split-media figure{background:rgba(255,255,255,.06);border-color:var(--glass-dark-line)}
+.split-media figcaption{margin:.7rem 0 .2rem}
+
+/* Forms: frosted panels */
+.form-card{border-radius:var(--r-lg);background:rgba(255,255,255,.86);backdrop-filter:blur(24px) saturate(170%);-webkit-backdrop-filter:blur(24px) saturate(170%);border:1px solid rgba(255,255,255,.75);box-shadow:0 40px 80px -36px rgba(0,0,0,.6)}
+.form-card::before{display:none}
+.field input,.field select,.field textarea{background:rgba(255,255,255,.75);border:1px solid rgba(15,26,46,.14);border-radius:12px}
+.contact-points svg{border-radius:12px}
+.on-dark .contact-points svg{border:1px solid rgba(255,255,255,.14);backdrop-filter:blur(8px)}
+
+/* Dropdown menu: frosted */
+.nav .dropdown{border-radius:18px;background:rgba(255,255,255,.9);backdrop-filter:var(--blur);-webkit-backdrop-filter:var(--blur);border:1px solid var(--glass-line)}
+.nav .dropdown::before{display:none}
+.nav .dropdown a{border-radius:10px}
+
+/* Footer */
+.socials a{border:1px solid rgba(255,255,255,.1);border-radius:12px}
+
+/* Cookie notice: frosted dark */
+.cookie{background:rgba(15,26,46,.86);backdrop-filter:var(--blur);-webkit-backdrop-filter:var(--blur);border:1px solid rgba(255,255,255,.12);border-radius:20px}
+@media (max-width:560px){.steps{grid-template-columns:1fr}.hero-trust li{font-size:.85rem}}
