@@ -63,7 +63,7 @@
         company_website: fd.get('company_website') || '', page: window.location.pathname,
       };
       var a = readAttr(); Object.keys(a).forEach(function (k) { payload[k] = a[k]; });
-      if (btn) { btn.disabled = true; btn.textContent = 'Sending…'; }
+      if (btn) { btn.disabled = true; btn.textContent = 'Sending'; }
       fetch('/api/contact', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(payload) })
         .then(function (r) { return r.json().catch(function () { return {}; }).then(function (j) { if (!r.ok) throw new Error(j.error || 'Something went wrong. Please call (800) 360-6115.'); return j; }); })
         .then(function () {
@@ -97,6 +97,21 @@
     });
     document.body.appendChild(bar);
   }
+  // ---------- Photo backgrounds: data-bg="name" loads /images/name-800|1600.webp shortly before it scrolls into view ----------
+  var photos = document.querySelectorAll('[data-bg]');
+  var setBg = function (el) {
+    var w = (window.innerWidth || 1200) * (window.devicePixelRatio || 1) > 1000 ? 1600 : 800;
+    el.style.setProperty('--bg', 'url(/images/' + el.getAttribute('data-bg') + '-' + w + '.webp)');
+  };
+  if ('IntersectionObserver' in window) {
+    var bgio = new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) { if (en.isIntersecting) { setBg(en.target); bgio.unobserve(en.target); } });
+    }, { rootMargin: '600px 0px' });
+    for (var b = 0; b < photos.length; b++) bgio.observe(photos[b]);
+  } else {
+    for (var b2 = 0; b2 < photos.length; b2++) setBg(photos[b2]);
+  }
+
   // ---------- Motion: sections slide in as you scroll, numbers count up ----------
   // Skipped for visitors whose device asks for reduced motion, and in the admin editor (no scripts run there).
   var header = document.querySelector('.site-header');

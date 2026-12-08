@@ -9,3 +9,6 @@
 - Leads are delivered by `api/contact.js` (Resend email and/or webhook). Never store leads in this repo; it is public.
 - Copy rules: no em dashes. Keep WCAG AA contrast: `--green` (#00B74F) only on dark backgrounds, `--green-ink` (#00843D) on light ones.
 - `assets/site.css` and `assets/site.js` are cached for a year and loaded as `?v=YYYYMMDD`. After changing either file, bump the `?v=` value in every page and in `admin/templates/*.html`, or returning visitors keep the old copy.
+- Design (2026-12): matches ati-products.com, the parent company. Inter font (assets/fonts/inter-latin-var.woff2), navy #0f1a2e, ATI green #00703a (bright #3ddc84 and #7fd9a8 only on dark), Business Essentials blue #1d4ed8 for eyebrows on light, and the green/blue/orange family stripe.
+- Photo backgrounds: a section with `data-bg="bg-name"` gets `/images/bg-name-800.webp` or `-1600.webp` loaded by site.js as it nears the screen. Dark photo sections use class `photo on-dark` (add `bg-green` for the green tint, `center` for an even overlay); light ones use `bg-gray photo-light`. Hero photos are a real `<img class="hero-bg">` with a matching preload in the head.
+- The header has a navy top bar linking to ati-products.com; the footer has "The ATI Family" column (ATI Products, ATI Construction Products, Scaffold Exchange).
