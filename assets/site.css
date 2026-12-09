@@ -71,7 +71,7 @@ strong{color:var(--head);font-weight:700}
 
 /* ---------- Header: clear over the hero, frosted once you scroll ---------- */
 .site-header{position:fixed;top:0;left:0;right:0;z-index:100;color:#fff;transition:background .35s,backdrop-filter .35s,box-shadow .35s,border-color .35s;border-bottom:1px solid transparent}
-.site-header.scrolled{background:rgba(7,15,31,.72);backdrop-filter:blur(20px) saturate(170%);-webkit-backdrop-filter:blur(20px) saturate(170%);border-bottom-color:rgba(255,255,255,.08);box-shadow:0 20px 40px -30px rgba(0,0,0,.8)}
+.site-header.scrolled{background:rgba(7,15,31,.88);backdrop-filter:blur(20px) saturate(170%);-webkit-backdrop-filter:blur(20px) saturate(170%);border-bottom-color:rgba(255,255,255,.08);box-shadow:0 20px 40px -30px rgba(0,0,0,.8)}
 .topbar{font-size:.8rem;color:#b9c4d2;border-bottom:1px solid rgba(255,255,255,.08);max-height:40px;overflow:hidden;transition:max-height .35s var(--ease),opacity .3s}
 .site-header.scrolled .topbar{max-height:0;opacity:0;border-color:transparent}
 .topbar .wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;min-height:38px}
