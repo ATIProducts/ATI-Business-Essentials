@@ -112,16 +112,107 @@
     for (var b2 = 0; b2 < photos.length; b2++) setBg(photos[b2]);
   }
 
+
+  // ---------- v3 motion: progress bar, hero slideshows, industries ticker, card spotlight, image tilt ----------
+  var still = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var bar = document.createElement('div');
+  bar.className = 'progress'; bar.setAttribute('aria-hidden', 'true');
+  document.body.appendChild(bar);
+  var ticking = false;
+  var paint = function () {
+    ticking = false;
+    var h = document.documentElement.scrollHeight - window.innerHeight;
+    bar.style.transform = 'scaleX(' + (h > 0 ? Math.min(window.scrollY / h, 1) : 0) + ')';
+  };
+  window.addEventListener('scroll', function () { if (!ticking) { ticking = true; requestAnimationFrame(paint); } }, { passive: true });
+  paint();
+
+  // Hero slideshow: <section class="hero" data-slides="bg-a,bg-b"> adds those photos after the page loads
+  Array.prototype.forEach.call(document.querySelectorAll('.hero'), function (hero) {
+    var nextEl = hero.nextElementSibling;
+    if (!hero.classList.contains('hero-slim') && !hero.classList.contains('with-form') && !(nextEl && nextEl.classList.contains('answer-wrap'))) {
+      var cue = document.createElement('span'); cue.className = 'scroll-cue'; cue.setAttribute('aria-hidden', 'true'); hero.appendChild(cue);
+    }
+    var names = (hero.getAttribute('data-slides') || '').split(',').map(function (x) { return x.trim(); }).filter(Boolean);
+    var first = hero.querySelector('.hero-bg');
+    if (still || !names.length || !first) return;
+    window.addEventListener('load', function () {
+      var w = (window.innerWidth || 1200) * (window.devicePixelRatio || 1) > 1000 ? 1600 : 800;
+      var slides = [first];
+      names.forEach(function (n) {
+        var img = new Image();
+        img.className = 'hero-slide'; img.alt = ''; img.decoding = 'async';
+        img.src = '/images/' + n + '-' + w + '.webp';
+        first.parentNode.insertBefore(img, first.nextSibling);
+        slides.push(img);
+      });
+      var dots = document.createElement('div'); dots.className = 'slide-dots'; dots.setAttribute('aria-hidden', 'true');
+      slides.forEach(function () { dots.appendChild(document.createElement('span')); });
+      hero.appendChild(dots);
+      var i = 0;
+      var show = function (k) {
+        slides.forEach(function (s, j) { s.classList.toggle('is-active', j === k); });
+        Array.prototype.forEach.call(dots.children, function (d, j) { d.classList.toggle('on', j === k); });
+      };
+      hero.classList.add('has-slides');
+      show(0);
+      setInterval(function () { if (document.hidden) return; i = (i + 1) % slides.length; show(i); }, 6000);
+    });
+  });
+
+  // Long chip lists (industries) become two rows that drift past in opposite directions
+  Array.prototype.forEach.call(document.querySelectorAll('.pill-list'), function (ul) {
+    var items = ul.children;
+    if (still || items.length < 12 || ul.closest('.card')) return;
+    var ticker = document.createElement('div'); ticker.className = 'ticker'; ticker.setAttribute('aria-hidden', 'true');
+    var half = Math.ceil(items.length / 2);
+    [0, 1].forEach(function (row) {
+      var track = document.createElement('div'); track.className = 'track' + (row ? ' rev' : '');
+      track.style.setProperty('--dur', (half * 3.2) + 's');
+      for (var copy = 0; copy < 2; copy++) {
+        var list = document.createElement('ul'); list.className = 'pill-list';
+        for (var k = row * half; k < Math.min(items.length, (row + 1) * half); k++) list.appendChild(items[k].cloneNode(true));
+        track.appendChild(list);
+      }
+      ticker.appendChild(track);
+    });
+    ul.classList.add('sr-only');
+    ul.parentNode.insertBefore(ticker, ul.nextSibling);
+  });
+
+  // Spotlight that follows the mouse across glass cards, and a gentle tilt on framed images
+  if (window.matchMedia && window.matchMedia('(hover: hover)').matches && !still) {
+    document.addEventListener('pointermove', function (e) {
+      var c = e.target.closest && e.target.closest('.card, .member');
+      if (c) { var r = c.getBoundingClientRect(); c.style.setProperty('--mx', (e.clientX - r.left) + 'px'); c.style.setProperty('--my', (e.clientY - r.top) + 'px'); }
+    }, { passive: true });
+    Array.prototype.forEach.call(document.querySelectorAll('.split-media figure'), function (f) {
+      f.addEventListener('pointermove', function (e) {
+        var r = f.getBoundingClientRect(), x = (e.clientX - r.left) / r.width - 0.5, y = (e.clientY - r.top) / r.height - 0.5;
+        f.style.setProperty('--ry', (x * 8).toFixed(2) + 'deg'); f.style.setProperty('--rx', (-y * 8).toFixed(2) + 'deg');
+      });
+      f.addEventListener('pointerleave', function () { f.style.setProperty('--ry', '0deg'); f.style.setProperty('--rx', '0deg'); });
+    });
+  }
+
+  // Process steps: the joining line draws across when the steps come into view
+  if ('IntersectionObserver' in window) {
+    var sio = new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) { if (en.isIntersecting) { en.target.classList.add('drawn'); sio.unobserve(en.target); } });
+    }, { threshold: 0.3 });
+    Array.prototype.forEach.call(document.querySelectorAll('.steps'), function (s) { sio.observe(s); });
+  }
+
   // ---------- Motion: sections slide in as you scroll, numbers count up ----------
   // Skipped for visitors whose device asks for reduced motion, and in the admin editor (no scripts run there).
   var header = document.querySelector('.site-header');
   if (header) {
-    var onScroll = function () { header.classList.toggle('scrolled', window.scrollY > 8); };
+    var onScroll = function () { header.classList.toggle('scrolled', window.scrollY > 24); };
     window.addEventListener('scroll', onScroll, { passive: true }); onScroll();
   }
   var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   if (!reduce && 'IntersectionObserver' in window) {
-    var SEL = '.section .section-head, .section .card, .section .split > *, .section .stats > li, .section .steps > li, .section .faq > details, .section .answer-box, .section .prose > h2, .section .prose > p, .section .prose > ul, .section .form-card, .section .pill-list, .section .checklist, .section .contact-points, .section .wrap > h2, .section .wrap > .lead, .section .wrap > .btn-row, .section .blog-card';
+    var SEL = '.section .ticker, .section .logos, .section .member, .section .price-group > h2, .section .section-head, .section .card, .section .split > *, .section .stats > li, .section .steps > li, .section .faq > details, .section .answer-box, .section .prose > h2, .section .prose > p, .section .prose > ul, .section .form-card, .section .pill-list, .section .checklist, .section .contact-points, .section .wrap > h2, .section .wrap > .lead, .section .wrap > .btn-row, .section .blog-card';
     var els = Array.prototype.slice.call(document.querySelectorAll(SEL));
     var picked = els.filter(function (el) {
       for (var p = el.parentElement; p; p = p.parentElement) if (els.indexOf(p) !== -1) return false; // no nested reveals
