@@ -207,7 +207,13 @@
   // Skipped for visitors whose device asks for reduced motion, and in the admin editor (no scripts run there).
   var header = document.querySelector('.site-header');
   if (header) {
-    var onScroll = function () { header.classList.toggle('scrolled', window.scrollY > 24); };
+    var logo = header.querySelector('.brand img');
+    var onScroll = function () {
+      var on = window.scrollY > 24;
+      header.classList.toggle('scrolled', on);
+      // white logo over the hero photo, full-color logo on the light frosted bar
+      if (logo) { var want = on ? '/images/ati-business-essentials-logo.webp' : '/images/ati-business-essentials-logo-white.webp'; if (logo.getAttribute('src') !== want) logo.setAttribute('src', want); }
+    };
     window.addEventListener('scroll', onScroll, { passive: true }); onScroll();
   }
   var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
