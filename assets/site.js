@@ -264,4 +264,12 @@
     });
     document.documentElement.classList.add('anim');
   }
+
+  /* Sideways-scrolling card rows: reachable and scrollable from the keyboard */
+  document.querySelectorAll('.lay-carousel .grid').forEach(function (g) {
+    var h = g.closest('section').querySelector('h2');
+    g.setAttribute('tabindex', '0');
+    g.setAttribute('role', 'region');
+    g.setAttribute('aria-label', (h ? h.textContent.trim() : 'Cards') + ', scrolls sideways');
+  });
 })();
