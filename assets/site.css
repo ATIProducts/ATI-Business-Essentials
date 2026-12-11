@@ -1,5 +1,5 @@
 /* ATI Business Essentials site styles, v5 (2026-12-09).
-   Its own look: ATI brand colors only (ATI green, black, white, neutral grays), bold Inter headlines, one angled
+   Its own look: ATI brand colors only (ATI green, black, white, neutral grays), bold Inter headlines, straight section edges (no angles),
    photo bands, a full-width hero slideshow with frosted cards, a floating frosted glass header and
    glass buttons. Sections differ by LAYOUT, not only by color (lay-* classes on <section>):
      lay-rows      cards become full-width rows with dividers
@@ -28,7 +28,7 @@
   --blue:#00703a;--blue-deep:#004a26;--orange:#c2410c;
   --head:#1a1a1a;--text:#434343;--muted:#666666;--line:#e6e6e6;
   --sans:'Inter','Inter Fallback',system-ui,-apple-system,'Segoe UI',sans-serif;
-  --r:18px;--max:1200px;--cut:4vw;
+  --r:18px;--max:1200px;--cut:0px;
   --ease:cubic-bezier(.2,.7,.2,1);
   --shadow:0 1px 2px rgba(26,26,26,.05),0 18px 40px -26px rgba(26,26,26,.35);
   --shadow-lift:0 2px 4px rgba(26,26,26,.05),0 30px 60px -30px rgba(26,26,26,.45);
@@ -145,7 +145,7 @@ strong{color:var(--head);font-weight:700}
 }
 
 /* ---------- Hero: full-width slideshow with an angled bottom edge ---------- */
-.hero{position:relative;overflow:hidden;isolation:isolate;min-height:min(96svh,900px);display:flex;align-items:center;padding:170px 0 calc(120px + var(--cut));background:var(--navy);color:#e8e8e8;clip-path:polygon(0 0,100% 0,100% calc(100% - var(--cut)),0 100%)}
+.hero{position:relative;overflow:hidden;isolation:isolate;min-height:min(96svh,900px);display:flex;align-items:center;padding:170px 0 calc(120px + var(--cut));background:var(--navy);color:#e8e8e8}
 .hero.hero-slim{min-height:min(64svh,620px);padding:160px 0 calc(80px + var(--cut))}
 .hero .hero-bg,.hero .hero-slide{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;transition:opacity 1.6s ease}
 .hero.has-slides .hero-bg:not(.is-active),.hero .hero-slide:not(.is-active){opacity:0}
@@ -173,7 +173,7 @@ strong{color:var(--head);font-weight:700}
 .slide-dots span{width:3px;height:26px;border-radius:2px;background:rgba(255,255,255,.35);overflow:hidden}
 .slide-dots span.on::after{content:"";display:block;width:100%;background:#fff;animation:doty 6s linear forwards}
 @media (max-width:960px){.hero.with-form>.wrap{grid-template-columns:1fr}.hero{min-height:0;padding:130px 0 calc(90px + var(--cut))}.hero.hero-slim{min-height:0;padding:130px 0 calc(70px + var(--cut))}.slide-dots{display:none}}
-@media (max-width:720px){:root{--cut:8vw}.hero{padding-top:120px}}
+@media (max-width:720px){:root{--cut:0px}.hero{padding-top:120px}}
 
 /* ---------- "In short" box ---------- */
 .answer-wrap{position:relative;z-index:5;margin-top:calc(-1 * var(--cut) - 40px)}
