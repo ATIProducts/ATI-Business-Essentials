@@ -62,9 +62,11 @@ the phone number instead, so no conversion is counted for a lead nobody got.
   4. Recommended: limit the app to the one mailbox it sends from (an
      Exchange "application access policy" or RBAC for Applications), so it
      cannot send as anyone else.
-  Then set `MS_TENANT_ID`, `MS_CLIENT_ID`, `MS_CLIENT_SECRET`, `MS_SENDER`
-  (the mailbox the email comes from) and `LEAD_NOTIFY_EMAIL` (where leads
-  go; comma-separate several).
+  Then set `MS_TENANT_ID`, `MS_CLIENT_ID` and `MS_CLIENT_SECRET`. Leads are
+  sent from and to `sales@ati-businessessentials.com`, which must be a real
+  mailbox (a user or shared mailbox, not just an alias or group). To change
+  that, set `MS_SENDER` (the mailbox the email comes from) and/or
+  `LEAD_NOTIFY_EMAIL` (where leads go; comma-separate several).
 - **Forward to Leads Plus (or another system).** Set `LEAD_WEBHOOK_URL` to
   the Leads Plus intake address (or Zapier, Make). Optionally set
   `LEAD_WEBHOOK_SECRET`; it is sent as the `X-Webhook-Secret` header so the
@@ -92,8 +94,8 @@ Vercel → your project → **Settings → Environment Variables**:
 | `MS_TENANT_ID` | Microsoft 365, from Step 4 |
 | `MS_CLIENT_ID` | Microsoft 365, from Step 4 |
 | `MS_CLIENT_SECRET` | Microsoft 365, from Step 4 |
-| `MS_SENDER` | the mailbox leads are sent from |
-| `LEAD_NOTIFY_EMAIL` | where leads go, e.g. `info@ati-businessessentials.com` |
+| `MS_SENDER` | optional, defaults to `sales@ati-businessessentials.com` |
+| `LEAD_NOTIFY_EMAIL` | optional, defaults to `sales@ati-businessessentials.com` |
 | `LEAD_WEBHOOK_URL` | optional, Leads Plus intake address |
 | `LEAD_WEBHOOK_SECRET` | optional, shared secret for the webhook |
 | `RESEND_API_KEY` | optional, only if using Resend instead |

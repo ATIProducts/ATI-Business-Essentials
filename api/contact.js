@@ -6,10 +6,11 @@
 //
 //   MS_TENANT_ID +         Email through Microsoft 365 (Microsoft Graph). An
 //   MS_CLIENT_ID +         app registered in Microsoft Entra with the
-//   MS_CLIENT_SECRET +     application permission Mail.Send (admin consent
-//   MS_SENDER +            granted). MS_SENDER is the mailbox the email is
-//   LEAD_NOTIFY_EMAIL      sent from; LEAD_NOTIFY_EMAIL is where leads go
-//                          (comma-separate several). See SETUP.md, Step 4.
+//   MS_CLIENT_SECRET       application permission Mail.Send (admin consent
+//                          granted). Leads are sent from and to
+//                          sales@ati-businessessentials.com; set MS_SENDER
+//                          or LEAD_NOTIFY_EMAIL (comma-separate several) to
+//                          change that. See SETUP.md, Step 4.
 //   RESEND_API_KEY +       Email through Resend (resend.com, free up to 3,000
 //   LEAD_NOTIFY_EMAIL      emails a month), sent to LEAD_NOTIFY_EMAIL
 //                          (comma-separate several). Until you verify your
@@ -24,6 +25,11 @@
 // After a lead is delivered, visitors go to /thank-you-form (Google Ads can
 // count that page as a conversion). Without JavaScript, a plain form post is
 // redirected there too.
+
+// Leads go to the sales inbox, sent from that same Microsoft 365 mailbox,
+// unless LEAD_NOTIFY_EMAIL / MS_SENDER are set in Vercel.
+const SALES_INBOX = 'sales@ati-businessessentials.com';
+const SENDER = () => process.env.MS_SENDER || SALES_INBOX;
 
 const clip = (v, n) => (typeof v === 'string' ? v.trim().slice(0, n) : '');
 const esc = (t) => String(t).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);
@@ -67,7 +73,7 @@ async function sendWithMicrosoft({ subject, html, recipients, replyTo }) {
     console.error('Microsoft 365 sign-in failed', tokenRes.status, token.error, token.error_description);
     return { ok: false, status: tokenRes.status };
   }
-  const sendRes = await fetch(`https://graph.microsoft.com/v1.0/users/${encodeURIComponent(process.env.MS_SENDER)}/sendMail`, {
+  const sendRes = await fetch(`https://graph.microsoft.com/v1.0/users/${encodeURIComponent(SENDER())}/sendMail`, {
     method: 'POST',
     headers: { Authorization: `Bearer ${token.access_token}`, 'Content-Type': 'application/json' },
     body: JSON.stringify({
@@ -113,9 +119,9 @@ module.exports = async (req, res) => {
   const tasks = [];
 
   const html = rows.map((k) => `<p><strong>${labels[k]}:</strong> ${esc(lead[k]).replace(/\n/g, '<br>')}</p>`).join('');
-  const recipients = String(process.env.LEAD_NOTIFY_EMAIL || '').split(',').map((s) => s.trim()).filter(Boolean);
+  const recipients = String(process.env.LEAD_NOTIFY_EMAIL || SALES_INBOX).split(',').map((s) => s.trim()).filter(Boolean);
 
-  if (process.env.MS_TENANT_ID && process.env.MS_CLIENT_ID && process.env.MS_CLIENT_SECRET && process.env.MS_SENDER && recipients.length) {
+  if (process.env.MS_TENANT_ID && process.env.MS_CLIENT_ID && process.env.MS_CLIENT_SECRET && recipients.length) {
     tasks.push(sendWithMicrosoft({ subject, html, recipients, replyTo: lead }));
   }
   if (process.env.RESEND_API_KEY && recipients.length) {
