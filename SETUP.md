@@ -48,35 +48,19 @@ lead is delivered, the visitor lands on `/thank-you-form` (Google Ads can count
 that page as a conversion). If nothing is set up, the form shows an error with
 the phone number instead, so no conversion is counted for a lead nobody got.
 
-- **Microsoft 365 mailbox (recommended for ATI).** Someone with Microsoft 365
-  admin rights does this once, in the Microsoft Entra admin center
-  (entra.microsoft.com):
-  1. **App registrations → New registration.** Name it "ATI BE website
-     forms", single tenant, no redirect address. Copy the **Application
-     (client) ID** and **Directory (tenant) ID**.
-  2. **Certificates & secrets → New client secret.** Pick the longest expiry
-     and copy the secret's **Value** right away (it is shown once). Put a
-     reminder on the calendar to replace it before it expires.
-  3. **API permissions → Add a permission → Microsoft Graph → Application
-     permissions → Mail.Send**, then click **Grant admin consent**.
-  4. Recommended: limit the app to the one mailbox it sends from (an
-     Exchange "application access policy" or RBAC for Applications), so it
-     cannot send as anyone else.
-  Then set `MS_TENANT_ID`, `MS_CLIENT_ID` and `MS_CLIENT_SECRET`. Leads are
-  sent from and to `sales@ati-businessessentials.com`, which must be a real
-  mailbox (a user or shared mailbox, not just an alias or group). To change
-  that, set `MS_SENDER` (the mailbox the email comes from) and/or
-  `LEAD_NOTIFY_EMAIL` (where leads go; comma-separate several).
+- **Email through Resend (what ATI uses).** In resend.com, create an API key
+  and set it as `RESEND_API_KEY`. Leads go to `sales@ati-businessessentials.com`
+  (set `LEAD_NOTIFY_EMAIL` to change that; comma-separate several). Until the
+  ati-businessessentials.com domain is verified in Resend, Resend only sends
+  to the email address the Resend account signed up with. After verifying the
+  domain, you can also set `LEAD_FROM_EMAIL` (e.g. `Website <web@ati-businessessentials.com>`).
 - **Forward to Leads Plus (or another system).** Set `LEAD_WEBHOOK_URL` to
   the Leads Plus intake address (or Zapier, Make). Optionally set
   `LEAD_WEBHOOK_SECRET`; it is sent as the `X-Webhook-Secret` header so the
   receiving side can reject fake leads. You can use this together with email.
-- **Email through Resend.** Still supported: set `RESEND_API_KEY` (and
-  `LEAD_FROM_EMAIL` after verifying the domain in Resend).
 
-The `/thank-you-appointment` page is for Microsoft Bookings: in the booking
-page's settings, set the page people go to after booking (if your Bookings
-plan offers it) to `https://ati-businessessentials.com/thank-you-appointment`.
+The `/thank-you-appointment` page is for the booking tool: set it as the page
+people go to after booking a call (`https://ati-businessessentials.com/thank-you-appointment`).
 
 ### Step 5: Add the settings in Vercel
 
@@ -91,14 +75,10 @@ Vercel → your project → **Settings → Environment Variables**:
 | `ADMIN_USERNAME` | the main login name, e.g. `admin` |
 | `ADMIN_PASSWORD` | the password from Step 3 |
 | `SESSION_SECRET` | the second string from Step 3 |
-| `MS_TENANT_ID` | Microsoft 365, from Step 4 |
-| `MS_CLIENT_ID` | Microsoft 365, from Step 4 |
-| `MS_CLIENT_SECRET` | Microsoft 365, from Step 4 |
-| `MS_SENDER` | optional, defaults to `sales@ati-businessessentials.com` |
 | `LEAD_NOTIFY_EMAIL` | optional, defaults to `sales@ati-businessessentials.com` |
 | `LEAD_WEBHOOK_URL` | optional, Leads Plus intake address |
 | `LEAD_WEBHOOK_SECRET` | optional, shared secret for the webhook |
-| `RESEND_API_KEY` | optional, only if using Resend instead |
+| `RESEND_API_KEY` | from Step 4 |
 | `LEAD_FROM_EMAIL` | optional, Resend only |
 | `SITE_URL` | optional, defaults to `https://ati-businessessentials.com` |
 

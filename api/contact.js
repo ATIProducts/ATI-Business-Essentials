@@ -4,13 +4,6 @@
 // database: leads are delivered by email and/or forwarded to another system.
 // Set at least ONE of these in Vercel (Settings → Environment Variables):
 //
-//   MS_TENANT_ID +         Email through Microsoft 365 (Microsoft Graph). An
-//   MS_CLIENT_ID +         app registered in Microsoft Entra with the
-//   MS_CLIENT_SECRET       application permission Mail.Send (admin consent
-//                          granted). Leads are sent from and to
-//                          sales@ati-businessessentials.com; set MS_SENDER
-//                          or LEAD_NOTIFY_EMAIL (comma-separate several) to
-//                          change that. See SETUP.md, Step 4.
 //   RESEND_API_KEY +       Email through Resend (resend.com, free up to 3,000
 //   LEAD_NOTIFY_EMAIL      emails a month), sent to LEAD_NOTIFY_EMAIL
 //                          (comma-separate several). Until you verify your
@@ -26,10 +19,8 @@
 // count that page as a conversion). Without JavaScript, a plain form post is
 // redirected there too.
 
-// Leads go to the sales inbox, sent from that same Microsoft 365 mailbox,
-// unless LEAD_NOTIFY_EMAIL / MS_SENDER are set in Vercel.
+// Leads go to the sales inbox unless LEAD_NOTIFY_EMAIL is set in Vercel.
 const SALES_INBOX = 'sales@ati-businessessentials.com';
-const SENDER = () => process.env.MS_SENDER || SALES_INBOX;
 
 const clip = (v, n) => (typeof v === 'string' ? v.trim().slice(0, n) : '');
 const esc = (t) => String(t).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);
@@ -53,41 +44,6 @@ function reply(req, res, status, payload) {
   }
   res.status(status).setHeader('Content-Type', 'text/html; charset=utf-8');
   res.send(`<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>${ok ? 'Thank you' : 'Message not sent'} | ATI Business Essentials</title><link rel="stylesheet" href="/assets/site.css"></head><body><main class="section"><div class="wrap" style="max-width:640px;text-align:center"><h1>${ok ? 'Thanks, we got it.' : 'Your message did not send'}</h1><p>${esc(ok ? 'A member of our team will reach out shortly, usually within one business day.' : payload.error)}</p><p><a class="btn btn-primary" href="/">Back to the home page</a></p></div></main></body></html>`);
-}
-
-// Microsoft 365: get an app token, then send from the MS_SENDER mailbox.
-// Resolves to a fetch-like { ok, status } so it counts like the others.
-async function sendWithMicrosoft({ subject, html, recipients, replyTo }) {
-  const tokenRes = await fetch(`https://login.microsoftonline.com/${encodeURIComponent(process.env.MS_TENANT_ID)}/oauth2/v2.0/token`, {
-    method: 'POST',
-    headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
-    body: new URLSearchParams({
-      client_id: process.env.MS_CLIENT_ID,
-      client_secret: process.env.MS_CLIENT_SECRET,
-      scope: 'https://graph.microsoft.com/.default',
-      grant_type: 'client_credentials',
-    }),
-  });
-  const token = await tokenRes.json().catch(() => ({}));
-  if (!tokenRes.ok || !token.access_token) {
-    console.error('Microsoft 365 sign-in failed', tokenRes.status, token.error, token.error_description);
-    return { ok: false, status: tokenRes.status };
-  }
-  const sendRes = await fetch(`https://graph.microsoft.com/v1.0/users/${encodeURIComponent(SENDER())}/sendMail`, {
-    method: 'POST',
-    headers: { Authorization: `Bearer ${token.access_token}`, 'Content-Type': 'application/json' },
-    body: JSON.stringify({
-      message: {
-        subject,
-        body: { contentType: 'HTML', content: html },
-        toRecipients: recipients.map((address) => ({ emailAddress: { address } })),
-        replyTo: [{ emailAddress: { address: replyTo.email, name: replyTo.name } }],
-      },
-      saveToSentItems: false,
-    }),
-  });
-  if (!sendRes.ok) console.error('Microsoft 365 send failed', sendRes.status, (await sendRes.text().catch(() => '')).slice(0, 300));
-  return { ok: sendRes.ok, status: sendRes.status };
 }
 
 module.exports = async (req, res) => {
@@ -121,9 +77,6 @@ module.exports = async (req, res) => {
   const html = rows.map((k) => `<p><strong>${labels[k]}:</strong> ${esc(lead[k]).replace(/\n/g, '<br>')}</p>`).join('');
   const recipients = String(process.env.LEAD_NOTIFY_EMAIL || SALES_INBOX).split(',').map((s) => s.trim()).filter(Boolean);
 
-  if (process.env.MS_TENANT_ID && process.env.MS_CLIENT_ID && process.env.MS_CLIENT_SECRET && recipients.length) {
-    tasks.push(sendWithMicrosoft({ subject, html, recipients, replyTo: lead }));
-  }
   if (process.env.RESEND_API_KEY && recipients.length) {
     tasks.push(fetch('https://api.resend.com/emails', {
       method: 'POST',
@@ -144,7 +97,7 @@ module.exports = async (req, res) => {
   }
 
   if (!tasks.length) {
-    console.error('Contact form: no delivery method set (Microsoft 365, Resend, or LEAD_WEBHOOK_URL). See SETUP.md, Step 4.');
+    console.error('Contact form: no delivery method set (RESEND_API_KEY or LEAD_WEBHOOK_URL). See SETUP.md, Step 4.');
     return reply(req, res, 503, { error: 'We could not send your message right now. Please call (800) 360-6115.' });
   }
   const results = await Promise.allSettled(tasks);
