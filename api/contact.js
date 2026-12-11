@@ -73,11 +73,13 @@ module.exports = async (req, res) => {
   const rows = Object.keys(labels).filter((k) => lead[k]);
   const subject = `New website lead: ${lead.name}${lead.service ? ` (${lead.service})` : ''}`;
   const tasks = [];
+  const labelsFor = [];
 
   const html = rows.map((k) => `<p><strong>${labels[k]}:</strong> ${esc(lead[k]).replace(/\n/g, '<br>')}</p>`).join('');
   const recipients = String(process.env.LEAD_NOTIFY_EMAIL || SALES_INBOX).split(',').map((s) => s.trim()).filter(Boolean);
 
   if (process.env.RESEND_API_KEY && recipients.length) {
+    labelsFor.push('Resend email');
     tasks.push(fetch('https://api.resend.com/emails', {
       method: 'POST',
       headers: { Authorization: `Bearer ${process.env.RESEND_API_KEY}`, 'Content-Type': 'application/json' },
@@ -93,6 +95,7 @@ module.exports = async (req, res) => {
   if (process.env.LEAD_WEBHOOK_URL) {
     const headers = { 'Content-Type': 'application/json' };
     if (process.env.LEAD_WEBHOOK_SECRET) headers['X-Webhook-Secret'] = process.env.LEAD_WEBHOOK_SECRET;
+    labelsFor.push('webhook');
     tasks.push(fetch(process.env.LEAD_WEBHOOK_URL, { method: 'POST', headers, body: JSON.stringify({ ...lead, source: 'ati-businessessentials.com', submitted_at: new Date().toISOString() }) }));
   }
 
@@ -102,7 +105,13 @@ module.exports = async (req, res) => {
   }
   const results = await Promise.allSettled(tasks);
   const delivered = results.some((r) => r.status === 'fulfilled' && r.value.ok);
-  results.forEach((r) => { if (r.status === 'rejected' || !r.value.ok) console.error('Lead delivery failed', r.status === 'rejected' ? r.reason : r.value.status); });
+  // Log why each failed send failed (Resend explains, e.g. an unverified domain),
+  // so Vercel → Logs shows the reason. Visitors only see the friendly message.
+  for (const [i, r] of results.entries()) {
+    if (r.status === 'fulfilled' && r.value.ok) continue;
+    const why = r.status === 'rejected' ? String(r.reason) : `${r.value.status} ${await r.value.text().catch(() => '')}`;
+    console.error(`Lead delivery failed (${labelsFor[i]}):`, why.slice(0, 400));
+  }
   if (!delivered) return reply(req, res, 502, { error: 'We could not send your message right now. Please call (800) 360-6115.' });
   return reply(req, res, 200, { ok: true });
 };
