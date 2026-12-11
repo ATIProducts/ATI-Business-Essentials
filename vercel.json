@@ -170,6 +170,15 @@
       ]
     },
     {
+      "source": "/thank-you-(form|appointment)",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, follow"
+        }
+      ]
+    },
+    {
       "source": "/assets/(.*)",
       "headers": [
         {

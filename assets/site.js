@@ -67,9 +67,14 @@
       fetch('/api/contact', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(payload) })
         .then(function (r) { return r.json().catch(function () { return {}; }).then(function (j) { if (!r.ok) throw new Error(j.error || 'Something went wrong. Please call (800) 360-6115.'); return j; }); })
         .then(function () {
+          // Tell Google Tag Manager, then go to the thank-you page (Google Ads
+          // can count it as a conversion). Wait at most 1.5 seconds for tags.
+          var gone = false;
+          var go = function () { if (!gone) { gone = true; window.location.assign('/thank-you-form'); } };
+          form.innerHTML = '<h3>Thanks, we got it.</h3><p class="form-msg ok" role="status">Your message is on its way. Taking you to the next step.</p>';
           window.dataLayer = window.dataLayer || [];
-          window.dataLayer.push({ event: 'generate_lead', lead_service: payload.service, form_location: payload.page });
-          form.innerHTML = '<h3>Thanks, we got it.</h3><p class="form-msg ok" role="status">Your message is on its way. A member of our team will reach out shortly, usually within one business day.</p>';
+          window.dataLayer.push({ event: 'generate_lead', lead_service: payload.service, form_location: payload.page, eventCallback: go, eventTimeout: 1500 });
+          setTimeout(go, 1600);
         })
         .catch(function (err) {
           var p = document.createElement('p');

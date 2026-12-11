@@ -79,6 +79,16 @@
       "file": "shipping-return-policy.html",
       "title": "Shipping and Return Policy",
       "group": "Pages"
+    },
+    {
+      "file": "thank-you-form.html",
+      "title": "Thank You (form)",
+      "group": "Pages"
+    },
+    {
+      "file": "thank-you-appointment.html",
+      "title": "Thank You (appointment)",
+      "group": "Pages"
     }
   ]
 }
