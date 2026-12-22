@@ -97,11 +97,15 @@
     });
     document.body.appendChild(bar);
   }
-  // ---------- Photo backgrounds: data-bg="name" loads /images/name-800|1600.webp shortly before it scrolls into view ----------
+  // ---------- Photo backgrounds: data-bg="name" loads /images/name-800|1600|2400.webp shortly before it scrolls into view ----------
+  // Every background photo has all three sizes; sharp screens (retina, 4K) get the 2400 one.
+  var photoWidth = function () {
+    var px = (window.innerWidth || 1200) * (window.devicePixelRatio || 1);
+    return px > 1700 ? 2400 : px > 1000 ? 1600 : 800;
+  };
   var photos = document.querySelectorAll('[data-bg]');
   var setBg = function (el) {
-    var w = (window.innerWidth || 1200) * (window.devicePixelRatio || 1) > 1000 ? 1600 : 800;
-    el.style.setProperty('--bg', 'url(/images/' + el.getAttribute('data-bg') + '-' + w + '.webp)');
+    el.style.setProperty('--bg', 'url(/images/' + el.getAttribute('data-bg') + '-' + photoWidth() + '.webp)');
   };
   if ('IntersectionObserver' in window) {
     var bgio = new IntersectionObserver(function (entries) {
@@ -137,7 +141,7 @@
     var first = hero.querySelector('.hero-bg');
     if (still || !names.length || !first) return;
     window.addEventListener('load', function () {
-      var w = (window.innerWidth || 1200) * (window.devicePixelRatio || 1) > 1000 ? 1600 : 800;
+      var w = photoWidth();
       var slides = [first];
       names.forEach(function (n) {
         var img = new Image();
