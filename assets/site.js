@@ -85,13 +85,13 @@
   });
 
   // ---------- Cookie consent (Google Consent Mode v2) ----------
-  var choice = null;
-  try { choice = localStorage.getItem('ati_consent'); } catch (e) {}
-  if (choice !== 'granted' && choice !== 'denied' && !/\/admin/.test(window.location.pathname)) {
+  // Shown until the visitor accepts or declines. "Cookie settings" in the footer brings it back.
+  var showCookieBar = function () {
+    if (document.querySelector('.cookie')) return;
     var bar = document.createElement('div');
     bar.className = 'cookie'; bar.setAttribute('role', 'region'); bar.setAttribute('aria-label', 'Cookie consent');
     bar.innerHTML = '<p>We use cookies to understand how visitors use this site and to measure our ads. You can accept or decline non-essential cookies. <a href="/privacy-policy">Privacy policy</a></p>' +
-      '<button type="button" class="btn btn-outline" data-c="denied" style="color:#fff;border-color:#fff">Decline</button>' +
+      '<button type="button" class="btn btn-outline" data-c="denied">Decline</button>' +
       '<button type="button" class="btn btn-primary" data-c="granted">Accept</button>';
     bar.addEventListener('click', function (e) {
       var v = e.target && e.target.getAttribute && e.target.getAttribute('data-c');
@@ -101,6 +101,23 @@
       bar.parentNode.removeChild(bar);
     });
     document.body.appendChild(bar);
+    return bar;
+  };
+  var choice = null;
+  try { choice = localStorage.getItem('ati_consent'); } catch (e) {}
+  if (!/\/admin/.test(window.location.pathname)) {
+    if (choice !== 'granted' && choice !== 'denied') showCookieBar();
+    var legal = document.querySelector('.footer-bottom ul');
+    if (legal) {
+      var li = document.createElement('li');
+      li.innerHTML = '<button type="button" class="cookie-settings">Cookie settings</button>';
+      li.firstChild.addEventListener('click', function () {
+        var bar = showCookieBar();
+        var first = (bar || document.querySelector('.cookie')).querySelector('button');
+        if (first) first.focus();
+      });
+      legal.appendChild(li);
+    }
   }
   // ---------- Photo backgrounds: data-bg="name" loads /images/name-800|1600|2400.webp shortly before it scrolls into view ----------
   // Every background photo has all three sizes; sharp screens (retina, 4K) get the 2400 one.
