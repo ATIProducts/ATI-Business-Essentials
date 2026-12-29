@@ -50,10 +50,10 @@ the phone number instead, so no conversion is counted for a lead nobody got.
 
 - **Email through Resend (what ATI uses).** In resend.com, create an API key
   and set it as `RESEND_API_KEY`. Leads go to `sales@ati-businessessentials.com`
-  (set `LEAD_NOTIFY_EMAIL` to change that; comma-separate several). Until the
-  ati-businessessentials.com domain is verified in Resend, Resend only sends
-  to the email address the Resend account signed up with. After verifying the
-  domain, you can also set `LEAD_FROM_EMAIL` (e.g. `Website <web@ati-businessessentials.com>`).
+  (set `LEAD_NOTIFY_EMAIL` to change that; comma-separate several). Emails are
+  sent from `website@ati-businessessentials.com`, so the
+  ati-businessessentials.com domain must show as Verified in the same Resend
+  account the key belongs to (set `LEAD_FROM_EMAIL` to use another sender).
 - **Forward to Leads Plus (or another system).** Set `LEAD_WEBHOOK_URL` to
   the Leads Plus intake address (or Zapier, Make). Optionally set
   `LEAD_WEBHOOK_SECRET`; it is sent as the `X-Webhook-Secret` header so the

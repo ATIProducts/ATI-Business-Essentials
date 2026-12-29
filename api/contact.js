@@ -4,12 +4,12 @@
 // database: leads are delivered by email and/or forwarded to another system.
 // Set at least ONE of these in Vercel (Settings → Environment Variables):
 //
-//   RESEND_API_KEY +       Email through Resend (resend.com, free up to 3,000
-//   LEAD_NOTIFY_EMAIL      emails a month), sent to LEAD_NOTIFY_EMAIL
-//                          (comma-separate several). Until you verify your
-//                          domain in Resend, LEAD_NOTIFY_EMAIL must be the
-//                          email you signed up to Resend with. After verifying,
-//                          set LEAD_FROM_EMAIL (e.g. Website <web@your-domain>).
+//   RESEND_API_KEY         Email through Resend (resend.com). Leads go to
+//                          sales@ati-businessessentials.com, sent from
+//                          website@ati-businessessentials.com, so that domain
+//                          must show as Verified in the same Resend account.
+//                          Optional: LEAD_NOTIFY_EMAIL (comma-separate
+//                          several) and LEAD_FROM_EMAIL change those.
 //   LEAD_WEBHOOK_URL       Also POSTs every lead as JSON to this address
 //                          (Leads Plus intake, Zapier, Make, etc.).
 //   LEAD_WEBHOOK_SECRET    Optional. Sent as the X-Webhook-Secret header so
@@ -84,7 +84,7 @@ module.exports = async (req, res) => {
       method: 'POST',
       headers: { Authorization: `Bearer ${process.env.RESEND_API_KEY}`, 'Content-Type': 'application/json' },
       body: JSON.stringify({
-        from: process.env.LEAD_FROM_EMAIL || 'ATI Website <onboarding@resend.dev>',
+        from: process.env.LEAD_FROM_EMAIL || 'ATI Business Essentials Website <website@ati-businessessentials.com>',
         to: recipients,
         reply_to: lead.email,
         subject,
