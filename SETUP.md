@@ -119,6 +119,8 @@ pages through `vercel.json`. Addresses that used a trailing slash
   and footer.
 - **Activity log:** shows who changed what, and links to each change on GitHub.
 
+**Get listed:** open **Get listed** in the admin for other websites to put the business on. Press a row for what the site asks for and the steps, then save the link to our listing so it gets checked. Never type a password there; write where it is kept. This uses the same settings as the rest of the admin. If you ever change SESSION_SECRET in Vercel, the saved listing notes can't be opened until the old one is put back.
+
 ## What the editor can't change
 
 The top menu, the footer, and the layout of sections are the same on every

@@ -280,6 +280,13 @@
     setActiveNav(e.currentTarget);
     renderNewPageForm();
   });
+  document.querySelector('[data-view="listings"]').addEventListener('click', function (e) {
+    if (!confirmLeave()) return;
+    setActiveNav(e.currentTarget);
+    resetScreen();
+    mainEl.classList.add('main-wide');
+    window.ATIListings.render(mainEl);
+  });
   document.querySelector('[data-view="account"]').addEventListener('click', function (e) {
     if (!confirmLeave()) return;
     setActiveNav(e.currentTarget);
@@ -327,6 +334,10 @@
       el('div', { class: 'welcome-tile' }, [
         el('h3', {}, ['Write a blog post']),
         el('p', {}, ['Click “+ New Blog Post,” type a title and the article, paste in a photo, and publish. It’s added to the Blog page for you.']),
+      ]),
+      el('div', { class: 'welcome-tile' }, [
+        el('h3', {}, ['Get listed']),
+        el('p', {}, ['Click “Get listed” for other websites to put your business on. It has what each one asks for, the steps, and whether your link is live.']),
       ]),
     ])]));
   }
