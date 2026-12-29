@@ -154,6 +154,8 @@ strong{color:var(--head);font-weight:700}
 .hero.has-slides .hero-bg:not(.is-active),.hero .hero-slide:not(.is-active){opacity:0}
 .hero::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(100deg,rgba(18,18,18,.92) 0%,rgba(18,18,18,.82) 50%,rgba(18,18,18,.5) 100%)}
 @media (max-width:960px){.hero::before{background:rgba(18,18,18,.84)}}
+/* photo-right: the first photo sits on the right half and fades into black behind the headline */
+@media (min-width:961px){.hero.photo-right{background:#121212}.hero.photo-right .hero-bg{left:auto;right:0;width:66%;-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 38%);mask-image:linear-gradient(90deg,transparent 0,#000 38%)}.hero.photo-right::before{background:linear-gradient(90deg,rgba(18,18,18,.92) 0%,rgba(18,18,18,.82) 45%,rgba(18,18,18,.3) 72%,rgba(18,18,18,.3) 100%)}}
 .hero>.wrap{width:100%}
 .hero-inner{max-width:780px}
 .hero h1{color:#fff;margin-bottom:.4em}
