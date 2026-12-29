@@ -648,3 +648,39 @@ strong{color:var(--head);font-weight:700}
 .photo .card{background:rgba(18,18,18,.66)}
 .on-dark .card p,.on-dark .faq details p,.on-dark .faq details li{color:#e8e8e8}
 .tone-blue :is(p,li,.section-head p){color:#fff}
+
+/* ---------- One subscription: many bills become one (2026-12-29) ---------- */
+.sub-merge{display:grid;grid-template-columns:minmax(0,1fr) 64px minmax(0,1fr);gap:28px;align-items:stretch}
+.sub-slips{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.sub-slips li{background:#fff;border:1px dashed #9a9a9a;border-radius:14px;padding:18px 22px;display:flex;flex-direction:column;justify-content:center;gap:2px;line-height:1.35}
+.sub-slips strong{font-size:1.06rem}
+.sub-slips span{font-size:.95rem;color:#5c5c5c}
+.sub-arrow{align-self:center;display:grid;place-items:center;width:64px;height:64px;border-radius:50%;background:var(--green);color:#fff}
+.sub-arrow svg{width:28px;height:28px}
+.sub-one{background:#121212;border-radius:26px;padding:clamp(26px,3.4vw,44px);box-shadow:var(--shadow-lift)}
+.sub-one h3{font-size:1.3rem;margin:0}
+.sub-price{margin:.1rem 0 1.1rem;font-size:1.2rem;color:#e8e8e8}
+.sub-price strong{margin-right:.08em;font-size:clamp(3rem,5.4vw,4.4rem);letter-spacing:-.05em;line-height:1.1;color:var(--green-bright)}
+.sub-one .checklist li{color:#f0f0f0}
+.sub-note{margin:1.1rem 0 1.4rem;color:#d6d6d6}
+@media (max-width:980px){.sub-merge{grid-template-columns:minmax(0,1fr);gap:20px}.sub-arrow{margin:0 auto;transform:rotate(90deg)}}
+@media (max-width:420px){.sub-slips{gap:10px}.sub-slips li{padding:14px}}
+/* comparison table: turns into stacked blocks on phones */
+.compare{width:100%;border-collapse:collapse;background:#fff;border-radius:var(--r);overflow:hidden;box-shadow:var(--shadow);line-height:1.4}
+.compare :is(th,td){text-align:left;padding:18px 24px;border-bottom:1px solid var(--line);vertical-align:middle}
+.compare thead th{color:var(--head);font-size:1rem}
+.compare thead th:last-child{background:var(--green);color:#fff}
+.compare tbody th{color:var(--head);font-weight:700}
+.compare td:nth-child(2){color:#5c5c5c}
+.compare td:last-child{background:#eef6f1;color:var(--head);font-weight:600}
+.compare td svg{width:20px;height:20px;color:var(--green);display:inline-block;vertical-align:-4px;margin-right:10px;stroke-width:3}
+.compare tbody tr:last-child>*{border-bottom:0;font-size:1.12rem;font-weight:700}
+@media (max-width:760px){
+  .compare,.compare tbody,.compare tr,.compare tbody th,.compare td{display:block}
+  .compare thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+  .compare tbody :is(th,td){border:0;padding:4px 20px}
+  .compare tbody th{padding-top:18px}
+  .compare td svg{flex:none;margin-top:2px}
+  .compare tr:not(:last-child) td:nth-child(2)::before{content:"Often from: "}
+  .compare tbody td:last-child{display:flex;align-items:flex-start;padding:10px 20px 14px;margin-top:8px}
+}
