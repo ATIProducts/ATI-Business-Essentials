@@ -2,7 +2,12 @@
   "pages": [
     {
       "file": "index.html",
-      "title": "Home (Leads Plus)",
+      "title": "Home",
+      "group": "Pages"
+    },
+    {
+      "file": "websites.html",
+      "title": "Websites",
       "group": "Pages"
     },
     {

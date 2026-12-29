@@ -1,26 +1,27 @@
 # ATI Business Essentials
 
-> ATI Business Essentials is an Arvada, Colorado company that builds Leads Plus, a lead and bid tracking platform for service businesses, and manages Google Ads, marketing, safety compliance, and website support for contractors nationwide.
+> ATI Business Essentials is an Arvada, Colorado company that builds and looks after websites for contractors and service businesses, with ongoing SEO, GEO, and AEO work. It also offers Leads Plus lead and bid tracking, marketing, safety compliance, and website repair.
 
 Key facts:
 - Legal name: ATI Business Essentials, LLC, a wholly owned subsidiary of ATI Products, LLC (sister company: ATI Construction Products, https://ati-constructionproducts.com/).
 - Location: Arvada, CO, USA. Serves service businesses nationwide.
 - Phone: (800) 360-6115.
-- Flagship product: Leads Plus, a lead and bid tracking platform that syncs qualified leads and quote values to Google Ads. From $299/month plus $699 onboarding.
-- Also offers: Marketing Hub software, managed Google Ads, Google Ads support and training, safety portal (ISNetworld, Avetta, Veriforce) compliance management, SiteDocs safety software, OSHAWise and MSHAWise, and Fix My Site website support.
+- Main service: custom websites for service businesses. $1,500 setup and $300/month, including ongoing SEO, GEO, and AEO work, an admin login to edit the site, and a monthly report. No long-term contract.
+- Also offers: Leads Plus lead and bid tracking (a separate product, from $299/month plus $699 onboarding), Marketing Hub software, landing pages, managed Google Ads, Google Ads support and training, safety portal (ISNetworld, Avetta, Veriforce) compliance management, SiteDocs safety software, OSHAWise and MSHAWise, and Fix My Site website support.
 
 ## Pages
-- [Home: Leads Plus](https://ati-businessessentials.com/): Leads Plus tracks every lead, call, and bid for contractors and service businesses, then sends qualified-lead data to Google Ads so you get better jobs. Book a free strategy call.
+- [Home](https://ati-businessessentials.com/): Custom websites for contractors and service businesses. $1,500 setup and $300/month with SEO, AI search work, monthly reports, and a login to edit it yourself.
+- [Websites](https://ati-businessessentials.com/websites): One website package for service businesses: custom design, your own admin login, ongoing SEO, GEO, and AEO work, and a monthly report. No long-term contract.
 - [Leads Plus](https://ati-businessessentials.com/leads-plus): Leads Plus captures website leads and calls, tracks bids from New to Won, and syncs qualified leads and quote values to Google Ads. From $299/month with unlimited users.
-- [Marketing](https://ati-businessessentials.com/marketing): Three ways to grow: Marketing Hub software, done-for-you paid ads management, or guided Google Ads support. Built for service businesses by Google-certified specialists.
-- [Services](https://ati-businessessentials.com/services): Beyond Leads Plus, ATI Business Essentials manages safety prequalification portals, resells SiteDocs safety software, offers OSHAWise and MSHAWise, and fixes WordPress websites.
+- [Marketing](https://ati-businessessentials.com/marketing): Marketing Hub software, landing pages, and Google Ads management or support. Built for service businesses by Google-certified specialists.
+- [Services](https://ati-businessessentials.com/services): ATI Business Essentials builds websites for service businesses and offers Leads Plus, marketing, safety portal compliance, SiteDocs, OSHAWise, and website repair.
 - [Safety Portal Compliance](https://ati-businessessentials.com/safety-portal-maintenance): ATI manages your contractor safety prequalification across ISNetworld, Avetta, Veriforce, Highwire, ComplyWorks, and Browz. 20+ years of experience. $100/hour.
 - [Safety Compliance Software](https://ati-businessessentials.com/safety-compliance-software): SiteDocs digitizes toolbox talks, JSAs, FLRAs, inspections, and OSHA 300 logs, with offline mode and certification alerts. Book a demo through ATI for an automatic 10% discount.
 - [OSHA & MSHA Companion](https://ati-businessessentials.com/osha-msha): OSHAWise and MSHAWise put OSHA and MSHA regulations, interpretations, and case law in one AI-powered platform. $228 per subscription through ATI Business Essentials.
 - [Fix My Site](https://ati-businessessentials.com/fix-my-site): Website repair and support for service businesses: broken pages, malware cleanup, speed optimization, migrations, and monthly plans from $200. No long-term contracts.
-- [Pricing](https://ati-businessessentials.com/pricing): Transparent pricing. Leads Plus from $299/month, Marketing Hub $299/month, Google Ads management from $450/month, landing pages and websites from $65/month hosting.
-- [About ATI Business Essentials](https://ati-businessessentials.com/about): ATI Business Essentials, an ATI Products, LLC company in Arvada, Colorado, helps service businesses track leads and bids and grow with smarter Google Ads. Meet founders Darren Franz and Sabra Starr.
-- [Contact Us](https://ati-businessessentials.com/contact): Book a free strategy call with ATI Business Essentials. Call (800) 360-6115 or send a message about Leads Plus, Google Ads, Marketing Hub, safety compliance, or website support.
+- [Pricing](https://ati-businessessentials.com/pricing): Clear pricing. Websites are $1,500 setup plus $300/month. Leads Plus from $299/month, Marketing Hub $299/month, landing pages $999 plus $65/month.
+- [About ATI Business Essentials](https://ati-businessessentials.com/about): ATI Business Essentials, an ATI Products, LLC company in Arvada, Colorado, builds websites for service businesses. Meet founders Darren Franz and Sabra Starr.
+- [Contact Us](https://ati-businessessentials.com/contact): Book a free strategy call with ATI Business Essentials. Call (800) 360-6115 or send a message about a new website, Leads Plus, marketing, or safety compliance.
 - [FAQ](https://ati-businessessentials.com/faq): Every question and answer from across the site in one place.
 
 ## Optional
@@ -31,286 +32,785 @@ Key facts:
 
 ---
 
-## Home: Leads Plus for Service Businesses
+## Home
+
 URL: https://ati-businessessentials.com/
 
-Track every lead. Track every bid. Train Google to send better jobs.
+**Websites That Bring In More Work**
 
-**What is Leads Plus?** Leads Plus is a lead and bid tracking platform from ATI Business Essentials built for contractors and service businesses that win work through bids and estimates. It captures website form leads and phone calls automatically, tracks bid amounts and status, and sends qualified-lead data back to Google Ads so your ads find more customers like your best ones.
-- Starts at $299/month plus $699 onboarding
-- Unlimited users, works in any web browser
-- Pairs with managed Google Ads for a complete lead engine
+We build your website, help customers find it on Google and in AI search, and give you a simple login to update it yourself. $1,500 to set up, then $300 a month.
+
+### What does ATI Business Essentials do?
+
+ATI Business Essentials builds and looks after websites for contractors and service businesses. You get a custom website, ongoing work to help you show up on Google and in AI search tools, a login to edit the site yourself, and a report every month. We also offer lead tracking, marketing, and safety compliance services.
+
+-  $1,500 setup, then $300/month
+
+-  One package, no long-term contract
+
+-  You can update it yourself
 
 ### Sound Familiar?
-Most service businesses deal with the same problems every day.
-- **CRMs are too complicated and too costly for your team.**
-- **Not enough quality leads.**
-- **No clear visibility into bid status and value.**
-- **Google sends junk leads you can’t use.**
-- **No feedback loop to improve your ads.**
-- **Marketing feels completely disconnected.**
 
-### The Solution: ATI’s Leads Plus for Service Businesses
-Stop fighting your CRM and start managing your leads. Leads Plus strips away the complexity and gives you a streamlined system that tracks every inquiry and phone call automatically. You get accurate lifecycle reporting and manageable leads without the technical headaches. It is lead management, simplified.
-- Simple lead and call capture from your website
-- Clean pipeline with no CRM clutter
-- Track bids, job types, and status
-- Tag qualified opportunities instantly
-- A dashboard built for clarity
+Most service businesses have the same problems with their website.
 
-### Leads Plus + Paid Ads + Marketing Hub
-Built to work together. Tools and support that help service businesses attract leads, manage marketing, and turn opportunities into growth.
+- Your website looks old, and customers can tell.: - It is slow or hard to use on a phone.: - You do not show up when people search for what you do.: - You have to call someone and wait to change one sentence.: - People visit, but nobody calls or asks for a quote.: - You have no idea what your website is doing for you.: ### A Website That Works as Hard as You Do
 
-- 150+: Clients helped nationwide
-- 4.9 Stars: Rated by our clients
-- 25+: Years of combined client success experience
+Your website should answer questions, show your work, and make it easy to ask for a quote. We design it, write it, and launch it. Then we keep working on it every month so it keeps getting better.
 
-### How Leads Plus Works
-Five steps turn every inquiry into data that makes your advertising smarter.
-1. **Lead Comes In**: Every form fill and phone call from your website or landing page is captured automatically.
-2. **Track the Bid**: Log bid amounts, job types, and status in seconds.
-3. **Mark Qualified Jobs**: Tag the leads that are real opportunities.
-4. **Google Learns**: Qualified data syncs with your Google Ads account.
-5. **Better Leads Come In**: Google targets more people like your best customers.
+- Custom design with your logo, colors, and photos
 
-### It Doesn’t Just Track Your Bids.
-It teaches Google who your best customers are.
-When you mark a lead as qualified, that data syncs with your advertising. Google uses it to improve targeting, so the leads you get keep getting better over time. Leads Plus also records the dollar value of each quote in Google Ads, which lets you compare revenue against ad spend and see your true return on investment.
+- Fast and easy to use on any phone
 
-### Why Service Businesses Choose Leads Plus
-- **Lower Cost Per Lead**: Stop paying for junk leads. Train Google to find real opportunities.
-- **Clear Revenue Visibility**: See exactly what is in your pipeline and what is closing.
-- **Better Close Rates**: Focus on qualified jobs, not tire-kickers.
-- **Zero Software Overwhelm**: No CRM bloat. Just leads, bids, and results.
-- **Built for Service Businesses**: Designed for companies that run on bids and estimates.
-- **Connect Marketing Hub**: Connect social media, websites, and paid ads to Leads Plus for better, more qualified marketing.
+- Quote forms and tap-to-call buttons on every page
 
-### Leads Plus Helps Service Industries All Over the U.S.
-If your company quotes, bids, or estimates before it wins a job, Leads Plus fits. Clients include:
-Scaffolding Companies, General Contractors, Roofing Contractors, Concrete & Foundation Contractors, Excavation Companies, Framing Contractors, Remodeling Contractors, HVAC Companies, Plumbing Companies, Electrical Contractors, Landscaping Companies, Tree & Forestry Services, Dumpster Rental Companies, Equipment Rental Companies, Commercial Service Contractors, Siding Contractors, Painting Contractors, Flooring Contractors, Drywall Contractors, Deck & Fence Builders, Kitchen & Bath Remodelers, Basement Finishing Companies, Waterproofing Contractors, Garage Door Companies, Window & Door Installers, Pool Builders, Hardscape Contractors, Site Preparation Contractors, Commercial Roofing Companies, Facility Maintenance Companies, Shoring & Formwork Companies, Fall Protection Installers, Construction Safety Providers, Industrial Contractors, Steel Erection Companies, Masonry Contractors, Retaining Wall Contractors, Drainage & Grading Contractors, Asphalt & Paving Companies, Parking Lot Maintenance Companies, Crane & Lift Services, Jobsite Supply Companies, Property Management Companies, Commercial Cleaning Services, Restoration & Mitigation Companies
+- Written to show up on Google and in AI answers
 
-### See Your Whole Pipeline at a Glance
-The Leads Plus dashboard puts your leads, bids, and pipeline in one simple view, so you always know what is coming in, what you are bidding on, and what is closing.
+### One Package. One Price.
+
+$1,500 to build and launch your website, then $300 a month for ongoing search work, your admin login, and monthly reports. No tiers to compare and no long-term contract.
+
+-
+150+
+Clients helped nationwide
+
+-
+4.9 Stars
+Rated by our clients
+
+-
+25+
+Years of combined client success experience
+
+### How It Works
+
+From the first call to a website that keeps improving.
+
+-
+
+- Free Call: Tell us about your business, your services, and the customers you want.
+
+-
+
+- We Build It: We design and write your website for you.
+
+-
+
+- You Review It: See the full website before it goes live and tell us what to change.
+
+-
+
+- We Launch It: We move your domain over and put the new website live.
+
+-
+
+- It Keeps Improving: Every month we work on your search results and send you a report.
+
+### Change It Yourself, Any Time
+
+- If you can use a Word document, you can update your website.: Log in, click on any text, and type. Swap a photo, add a page, or write a blog post, then publish. Your changes are usually live within about a minute. Or send it to us and we will help.
+
+### What You Get
+
+- Built for Phones: Quick to load and easy to use on a phone, with a call button always close by.
+
+- Found on Google: Ongoing SEO so your services show up when local customers search.
+
+- Ready for AI Search: GEO and AEO work so tools like ChatGPT and Google’s AI answers can understand and mention your business.
+
+- Easy to Edit: Your own login to change words, photos, and pages yourself.
+
+- Made to Get Calls: Clear quote forms and tap-to-call buttons on every page.
+
+- A Report Every Month: See what changed and how your website is doing, in plain language.
+
+### Built for Service Businesses All Over the U.S.
+
+If customers call you for a quote before they hire you, this is built for you. We work with:
+
+- Scaffolding Companies
+
+- General Contractors
+
+- Roofing Contractors
+
+- Concrete & Foundation Contractors
+
+- Excavation Companies
+
+- Framing Contractors
+
+- Remodeling Contractors
+
+- HVAC Companies
+
+- Plumbing Companies
+
+- Electrical Contractors
+
+- Landscaping Companies
+
+- Tree & Forestry Services
+
+- Dumpster Rental Companies
+
+- Equipment Rental Companies
+
+- Commercial Service Contractors
+
+- Siding Contractors
+
+- Painting Contractors
+
+- Flooring Contractors
+
+- Drywall Contractors
+
+- Deck & Fence Builders
+
+- Kitchen & Bath Remodelers
+
+- Basement Finishing Companies
+
+- Waterproofing Contractors
+
+- Garage Door Companies
+
+- Window & Door Installers
+
+- Pool Builders
+
+- Hardscape Contractors
+
+- Site Preparation Contractors
+
+- Commercial Roofing Companies
+
+- Facility Maintenance Companies
+
+- Shoring & Formwork Companies
+
+- Fall Protection Installers
+
+- Construction Safety Providers
+
+- Industrial Contractors
+
+- Steel Erection Companies
+
+- Masonry Contractors
+
+- Retaining Wall Contractors
+
+- Drainage & Grading Contractors
+
+- Asphalt & Paving Companies
+
+- Parking Lot Maintenance Companies
+
+- Crane & Lift Services
+
+- Jobsite Supply Companies
+
+- Property Management Companies
+
+- Commercial Cleaning Services
+
+- Restoration & Mitigation Companies
+
+### More Ways We Can Help
+
+Websites are what we do most. These services are here when you need them.
+
+- Leads Plus: Lead and bid tracking for companies that run on bids and estimates. A separate product from our websites, from $299/month.Learn more
+
+- Marketing: Marketing Hub software, landing pages, and Google Ads management or support.Learn more
+
+- Safety Portal Compliance: We manage your ISNetworld, Avetta, and Veriforce accounts so you stay approved to work.Learn more
+
+- Safety Compliance Software: SiteDocs replaces safety paperwork with digital forms, inspections, and alerts.Learn more
+
+- OSHA & MSHA Companion: OSHAWise and MSHAWise put regulations, interpretations, and case law in one place.Learn more
+
+- Fix My Site: Already have a website you want to keep? We repair, secure, and maintain it.Learn more
 
 ### From Leads to Innovative Tools and Equipment
-Win the job, then get what you need with AdjustaStairs™ and other products from ATI Construction Products.
 
+Win the job, then get what you need with AdjustaStairs™ and other products from ATI Construction Products.
 ATI Construction Products and ATI Business Essentials are wholly owned subsidiaries of ATI Products, LLC.
 
-### What Our Clients Say
-- "We finally know which leads are actually worth our time. Game changer." (Mike R., Roofing Contractor)
-- "Our cost per lead dropped 40% in the first three months." (Sarah T., Excavation Company Owner)
-- "Simple, clean, and it actually works. No CRM headaches." (Jason L., Landscaping Business)
+### Website FAQ
 
-### Leads Plus FAQ
+**How much does a website cost?**
 
-**Q: Is Leads Plus a CRM?**
-A: No. Leads Plus is a focused lead and bid tracking system. It skips the contact-management bloat of a full CRM and only tracks what service businesses need: incoming leads, calls, bid amounts, job types, and win or loss status.
+A website from ATI Business Essentials is a one-time $1,500 setup and $300 per month. The monthly fee covers ongoing search work, your admin login, and monthly reports. There is one package, so there is nothing to compare or upgrade.
 
-**Q: How does Leads Plus improve Google Ads results?**
-A: When you mark a lead as qualified, Leads Plus sends that conversion back to Google Ads along with the dollar value of the quote. Google then optimizes toward people who look like your qualified leads instead of anyone who fills out a form, which lowers cost per qualified lead over time.
+**What is included in the $300 per month?**
 
-**Q: How much does Leads Plus cost?**
-A: Leads Plus with a website connection is $299 per month. Leads Plus with website and call tracking is $349 per month. Both include a one-time $699 onboarding fee, unlimited users, and up to 3 edits per month. Bundling with managed Google Ads saves over 10%.
+Ongoing SEO, GEO, and AEO work so customers can find you on Google and in AI search tools, access to your own admin area, and a report every month.
 
-**Q: Who is Leads Plus built for?**
-A: Contractors and service businesses that quote or bid before winning a job, including roofers, scaffolding companies, general contractors, HVAC, plumbing, electrical, excavation, landscaping, and dozens of other trades across the United States.
+**Can I update the website myself?**
 
-**Q: Do I need to change my website to use Leads Plus?**
-A: No. ATI connects your existing website forms during onboarding. If you do not want to connect your site, ATI can build a standalone landing page that feeds Leads Plus for $999 setup and $65 per month.
+Yes. You get your own login. Click on any text to change it, swap a photo, add a page, or write a blog post, then publish. No coding needed.
 
-### When You’re Ready to Scale Beyond Leads Plus
-Marketing Hub connects your ads, social media, and website data, powered by AI insights from your pipeline.
+**Can I keep my current domain name?**
 
----
+Yes. If you already own your domain, we move it over to the new website, so your web address stays the same.
+
+**Do you use WordPress?**
+
+No. We build fast, custom-coded websites, so there are no WordPress plugins or themes to keep updated.
+
+**Is there a long-term contract?**
+
+No. ATI Business Essentials does not require long-term contracts.
+
+### Just Need Your Current Website Fixed?
+
+If you want to keep your website and it is broken, slow, or hacked, our Fix My Site team can repair it and keep it running.
+
+## Websites
+
+URL: https://ati-businessessentials.com/websites
+
+**A Website Built to Get You Quote Requests**
+
+We design it, write it, launch it, and keep improving it every month. You get a login to change anything you want. One package: $1,500 setup and $300 a month.
+
+### What is included in the website package?
+
+The website package from ATI Business Essentials is a custom website for your service business, an admin login so you can edit it yourself, ongoing SEO, GEO, and AEO work, and a monthly report. It costs $1,500 to set up and $300 per month, with no long-term contract.
+
+### Your Website, Done for You
+
+You run the business. We handle the website, from the first draft to launch day and every month after.
+
+- Custom design with your logo, colors, and photos
+
+- A page for each main service you offer
+
+- All the writing done for you
+
+- Quote forms that go straight to your email
+
+- Tap-to-call buttons for people on their phones
+
+- Colors and text that are easy for everyone to read
+
+### What We Do Every Month
+
+A website is not finished on launch day. This is what your $300 a month pays for.
+
+- SEO: Search engine optimization. We work on your pages so you show up when people search on Google.
+
+- GEO: Generative engine optimization. We make it easy for AI tools like ChatGPT to understand who you are and what you do.
+
+- AEO: Answer engine optimization. We write clear answers to the questions your customers ask, so search tools can use them.
+
+- Monthly Report: A report in plain language on what we did and how your website is doing.
+
+### Update It Yourself. No Coding.
+
+Your website comes with its own admin area. It works a lot like a Word document.
+
+- Click any sentence and type to change it
+
+- Click a photo to replace it
+
+- Add new pages and blog posts
+
+- Publish, and it is usually live within about a minute
+
+### How It Works
+
+-
+
+- Free Call: We talk about your business and the customers you want.
+
+-
+
+- We Build It: We design and write the whole website.
+
+-
+
+- You Review It: You see everything before it goes live.
+
+-
+
+- We Launch It: We move your domain over and put it live.
+
+-
+
+- It Keeps Improving: We work on it and report back every month.
+
+### One Package. One Price.
+
+Everything above is included. No tiers and no long-term contract.
+
+- Website Package: A custom website, your own admin login, and ongoing search work, all in one package.
+
+- Setup (one time): $1,500.
+Design, writing, and launch of your new website, including moving your current domain over.
+
+- Monthly: $300/month.
+Ongoing SEO, GEO, and AEO work, your admin login, and a report every month.
+
+- Not Part of the Package: These are separate services you can add at any time.
+
+- Landing pages
+
+- Google Ads management
+
+- Marketing Hub
+
+- Leads Plus lead and bid tracking
+
+### Website Questions, Answered
+
+**How much does a website cost?**
+
+A website from ATI Business Essentials is a one-time $1,500 setup and $300 per month. The monthly fee covers ongoing search work, your admin login, and monthly reports. There is one package, so there is nothing to compare or upgrade.
+
+**What is included in the $300 per month?**
+
+Ongoing SEO, GEO, and AEO work so customers can find you on Google and in AI search tools, access to your own admin area, and a report every month.
+
+**Can I update the website myself?**
+
+Yes. You get your own login. Click on any text to change it, swap a photo, add a page, or write a blog post, then publish. No coding needed.
+
+**Can I keep my current domain name?**
+
+Yes. If you already own your domain, we move it over to the new website, so your web address stays the same.
+
+**Do you use WordPress?**
+
+No. We build fast, custom-coded websites, so there are no WordPress plugins or themes to keep updated.
+
+**Is there a long-term contract?**
+
+No. ATI Business Essentials does not require long-term contracts.
+
+**Are Google Ads or social media included?**
+
+No. The website package covers your website and its search work. Google Ads, landing pages, and Marketing Hub are separate services you can add at any time.
+
+### Just Need Your Current Website Fixed?
+
+Fix My Site covers repairs, security, speed, and monthly maintenance for the website you already own.
 
 ## Leads Plus
+
 URL: https://ati-businessessentials.com/leads-plus
+
+**Everything You Need to Track Leads and Bids. Nothing You Don’t.**
 
 A simple, powerful system built for service businesses that operate on bids and estimates. Paired with Google Ads, it becomes a complete lead engine.
 
-**What does Leads Plus do?** Leads Plus captures every website form and phone call, organizes them into a clean pipeline, and lets you track each bid from New to Bidding to Won or Lost. When you tag a lead as qualified, the data and the quote value sync to Google Ads, so your advertising learns which customers are worth paying for.
+### What does Leads Plus do?
 
-### What Is Leads Plus?
+Leads Plus captures every website form and phone call, organizes them into a clean pipeline, and lets you track each bid from New to Bidding to Won or Lost. When you tag a lead as qualified, the data and the quote value sync to Google Ads, so your advertising learns which customers are worth paying for.
+
+### Sound Familiar?
+
+Most service businesses deal with the same problems every day.
+
+- CRMs are too complicated and too costly for your team.: - Not enough quality leads.: - No clear visibility into bid status and value.: - Google sends junk leads you can’t use.: - No feedback loop to improve your ads.: - Marketing feels completely disconnected.: ### What Is Leads Plus?
+
 Leads Plus is a simple bid tracking platform with no extra frills or bloated features. It captures your website or landing page forms and phone calls and organizes them into a clean pipeline, so you can easily see what is coming in, what you are bidding on, and what is closing.
+
 - Capture lead forms and calls automatically from websites and landing pages
+
 - Track bid amounts and job types
+
 - Track status: New, Bidding, Won, Lost
+
 - Tag qualified opportunities
+
 - Simple dashboard with zero CRM clutter
+
 - Access directly in any web browser
 
+### How Leads Plus Works
+
+Five steps turn every inquiry into data that makes your advertising smarter.
+
+-
+
+- Lead Comes In: Every form fill and phone call from your website or landing page is captured automatically.
+
+-
+
+- Track the Bid: Log bid amounts, job types, and status in seconds.
+
+-
+
+- Mark Qualified Jobs: Tag the leads that are real opportunities.
+
+-
+
+- Google Learns: Qualified data syncs with your Google Ads account.
+
+-
+
+- Better Leads Come In: Google targets more people like your best customers.
+
+### The Solution: ATI’s Leads Plus for Service Businesses
+
+Stop fighting your CRM and start managing your leads. Leads Plus strips away the complexity and gives you a streamlined system that tracks every inquiry and phone call automatically. You get accurate lifecycle reporting and manageable leads without the technical headaches. It is lead management, simplified.
+
+- Simple lead and call capture from your website
+
+- Clean pipeline with no CRM clutter
+
+- Track bids, job types, and status
+
+- Tag qualified opportunities instantly
+
+- A dashboard built for clarity
+
 ### Leads Plus + Managed Google Ads
+
 Combine your Google Ads with your Leads Plus platform: strategy, optimization, and ongoing performance management, built to work together.
-- **Campaign Strategy**: Custom campaigns built for your service area.
-- **Ongoing Optimization**: Continuous improvement based on real data.
-- **Performance Tracking**: Clear reporting tied to real opportunities.
-- **Smart Sync**: Qualified data connects to your advertising automatically.
+
+- Campaign Strategy: Custom campaigns built for your service area.
+
+- Ongoing Optimization: Continuous improvement based on real data.
+
+- Performance Tracking: Clear reporting tied to real opportunities.
+
+- Smart Sync: Qualified data connects to your advertising automatically.
 
 ### It Doesn’t Just Track Your Bids. It Teaches Google Who Your Best Customers Are.
+
 When you mark a lead as qualified, that data syncs with your advertising.
+
 - Improves data accuracy and helps Google find more customers like your best ones.
+
 - Adds the dollar value of your leads and quotes to your Google Ads account, so you can track revenue against ad spend for a true return on investment.
+
 - Built specifically for the service contracting industry, with results-driven functionality most agencies do not offer.
 
+### Why Service Businesses Choose Leads Plus
+
+- Lower Cost Per Lead: Stop paying for junk leads. Train Google to find real opportunities.
+
+- Clear Revenue Visibility: See exactly what is in your pipeline and what is closing.
+
+- Better Close Rates: Focus on qualified jobs, not tire-kickers.
+
+- Zero Software Overwhelm: No CRM bloat. Just leads, bids, and results.
+
+- Built for Service Businesses: Designed for companies that run on bids and estimates.
+
+- Connect Marketing Hub: Connect social media, websites, and paid ads to Leads Plus for better, more qualified marketing.
+
+### It Doesn’t Just Track Your Bids.
+
+- It teaches Google who your best customers are.: When you mark a lead as qualified, that data syncs with your advertising. Google uses it to improve targeting, so the leads you get keep getting better over time. Leads Plus also records the dollar value of each quote in Google Ads, which lets you compare revenue against ad spend and see your true return on investment.
+
 ### This Is Not a CRM
+
 It is a focused lead and bid tracking system, paired with expert Google Ads management, built specifically for service businesses. No bloat. No complexity. Just results.
 
 ### Leads Plus Questions, Answered
 
-**Q: What is the difference between Leads Plus and a CRM?**
-A: A CRM manages every contact, deal stage, email sequence, and task across a company. Leads Plus only does what bid-based service businesses need: capture leads and calls, track bid amounts and status, and tag qualified jobs. That focus makes it faster to adopt and lets it feed clean conversion data to Google Ads.
+**What is the difference between Leads Plus and a CRM?**
 
-**Q: What are the Leads Plus bid statuses?**
-A: Every lead moves through four statuses: New, Bidding, Won, and Lost. You can also tag any lead as a qualified opportunity, which is the signal Leads Plus sends to Google Ads.
+A CRM manages every contact, deal stage, email sequence, and task across a company. Leads Plus only does what bid-based service businesses need: capture leads and calls, track bid amounts and status, and tag qualified jobs. That focus makes it faster to adopt and lets it feed clean conversion data to Google Ads.
 
-**Q: Can Leads Plus track phone calls?**
-A: Yes. The Leads Plus + Website + Call Connection plan ($349 per month) adds call tracking, so phone leads appear in your pipeline alongside form submissions.
+**What are the Leads Plus bid statuses?**
 
-**Q: How many users can access Leads Plus?**
-A: Every plan includes unlimited users. Leads Plus runs in a web browser, so there is nothing to install.
+Every lead moves through four statuses: New, Bidding, Won, and Lost. You can also tag any lead as a qualified opportunity, which is the signal Leads Plus sends to Google Ads.
 
-**Q: What does onboarding include?**
-A: Onboarding is a one-time $699 fee that covers connecting your website forms (and calls, if selected) plus unlimited edits and modifications discussed during onboarding. After launch, each plan includes up to 3 edits per month.
+**Can Leads Plus track phone calls?**
 
-**Q: Do I have to use ATI for Google Ads to use Leads Plus?**
-A: No. Leads Plus works on its own. Bundling it with ATI’s managed Google Ads saves over 10% and gives you a team that uses your qualified-lead data to optimize campaigns.
+Yes. The Leads Plus + Website + Call Connection plan ($349 per month) adds call tracking, so phone leads appear in your pipeline alongside form submissions.
+
+**How many users can access Leads Plus?**
+
+Every plan includes unlimited users. Leads Plus runs in a web browser, so there is nothing to install.
+
+**What does onboarding include?**
+
+Onboarding is a one-time $699 fee that covers connecting your website forms (and calls, if selected) plus unlimited edits and modifications discussed during onboarding. After launch, each plan includes up to 3 edits per month.
+
+**Do I have to use ATI for Google Ads to use Leads Plus?**
+
+No. Leads Plus works on its own. Bundling it with ATI’s managed Google Ads saves over 10% and gives you a team that uses your qualified-lead data to optimize campaigns.
+
+**How does Leads Plus improve Google Ads results?**
+
+When you mark a lead as qualified, Leads Plus sends that conversion back to Google Ads along with the dollar value of the quote. Google then optimizes toward people who look like your qualified leads instead of anyone who fills out a form, which lowers cost per qualified lead over time.
+
+**How much does Leads Plus cost?**
+
+Leads Plus with a website connection is $299 per month. Leads Plus with website and call tracking is $349 per month. Both include a one-time $699 onboarding fee, unlimited users, and up to 3 edits per month. Bundling with managed Google Ads saves over 10%.
+
+**Who is Leads Plus built for?**
+
+Contractors and service businesses that quote or bid before winning a job, including roofers, scaffolding companies, general contractors, HVAC, plumbing, electrical, excavation, landscaping, and dozens of other trades across the United States.
+
+**Do I need to change my website to use Leads Plus?**
+
+No. ATI connects your existing website forms during onboarding. If you do not want to connect your site, ATI can build a standalone landing page that feeds Leads Plus for $999 setup and $65 per month.
+
+### What Our Clients Say
+
+★★★★★
+
+“We finally know which leads are actually worth our time. Game changer.”
+
+★★★★★
+
+“Our cost per lead dropped 40% in the first three months.”
+
+★★★★★
+
+“Simple, clean, and it actually works. No CRM headaches.”
 
 ### Ready to Scale Beyond Leads Plus?
+
 Marketing Hub connects your ads, social, and website data, with AI-powered insights from your pipeline.
 
----
+### Ready to Take Control of Your Business?
+
+Get a free strategy call. See how ATI Business Essentials can improve your business.
+
+- (800) 360-6115
+
+- Book a time on our calendar
+
+- Based in Arvada, Colorado. Serving service businesses nationwide.
 
 ## Marketing
+
 URL: https://ati-businessessentials.com/marketing
+
+**Marketing Support Built Around Your Business**
 
 Whether you want powerful marketing software, fully managed paid ads, or expert guidance while running ads yourself, we provide the tools and support to help service businesses generate better leads and grow with confidence.
 
-**What marketing services does ATI Business Essentials offer?** ATI offers three marketing options for service businesses: Marketing Hub, software that puts all your marketing data in one dashboard ($299/month); Paid Ads Management, where ATI runs your Google, Microsoft, or Meta ads for you (from $450/month); and Paid Ad Support, expert guidance and training for owners who run their own ads.
+### What marketing services does ATI Business Essentials offer?
+
+ATI offers four marketing options for service businesses: Marketing Hub, software that puts all your marketing data in one dashboard ($299/month); landing pages for a single service or ad ($999 setup plus $65/month); Paid Ads Management, where ATI runs your Google, Microsoft, or Meta ads for you (from $450/month); and Paid Ad Support, expert guidance and training for owners who run their own ads.
 
 ### You Don’t Need More Marketing Confusion
-Some businesses want everything handled for them. Some want tools to manage it internally. Others just need expert guidance to improve what they are already doing. That is why we offer three clear marketing solutions, so you can choose what fits your business best.
-- **Marketing Hub (Software)**: For businesses that want control with better tools.
-  - See all your marketing platforms in one place
-  - Log marketing activities automatically
-  - See performance with simple dashboards
-  - Manage marketing without extra complexity
-  - Sync with Leads Plus for better marketing insights
-- **Paid Ads Management (Done for You)**: For businesses that want everything handled.
-  - Campaign strategy and setup
-  - Ad creation and testing
-  - Conversion tracking setup
-  - Continuous optimization for better ROI
-  - Monthly reporting and insights
-  - Saves you time: we manage everything
-- **Paid Ad Support (Guided Advisory)**: For businesses running ads themselves who want expert guidance.
-  - Review of current campaigns
-  - Budget optimization recommendations
-  - Keyword and targeting guidance
-  - Tracking and conversion audits
-  - Clear action steps to improve performance
-  - Stay in control while improving results
+
+Some businesses want everything handled for them. Some want tools to manage it internally. Others just need expert guidance to improve what they are already doing. That is why we offer these clear marketing solutions, so you can choose what fits your business best.
+
+- Marketing Hub (Software): For businesses that want control with better tools.
+
+- See all your marketing platforms in one place
+
+- Log marketing activities automatically
+
+- See performance with simple dashboards
+
+- Manage marketing without extra complexity
+
+- Sync with Leads Plus for better marketing insights
+Learn More
+
+- Paid Ads Management (Done for You): For businesses that want everything handled.
+
+- Campaign strategy and setup
+
+- Ad creation and testing
+
+- Conversion tracking setup
+
+- Continuous optimization for better ROI
+
+- Monthly reporting and insights
+
+- Saves you time: we manage everything
+Learn More
+
+- Paid Ad Support (Guided Advisory): For businesses running ads themselves who want expert guidance.
+
+- Review of current campaigns
+
+- Budget optimization recommendations
+
+- Keyword and targeting guidance
+
+- Tracking and conversion audits
+
+- Clear action steps to improve performance
+
+- Stay in control while improving results
+Learn More
 
 ### Marketing Hub
-Leads Plus is the foundation. Marketing Hub is the expansion engine, connecting your ads, social, and website data with AI-powered insights.
+
+Marketing Hub connects your ads, social, and website data in one place, with AI-powered insights. It also works with Leads Plus.
 
 ### What Marketing Hub Does
-- **Connect All Channels**: Paid ads, social media, and website analytics in one view.
-- **Integrates With Leads Plus**: Your pipeline data powers smarter marketing decisions.
-- **AI-Powered Insights**: Analyze lead and bid patterns to uncover opportunities.
-- **Growth Recommendations**: Data-driven suggestions for targeting, messaging, and scaling.
-- **Industry Intelligence**: Identify opportunities within your service industry.
-- **Connected Ecosystem**: One platform connecting every marketing touchpoint.
+
+- Connect All Channels: Paid ads, social media, and website analytics in one view.
+
+- Integrates With Leads Plus: Your pipeline data powers smarter marketing decisions.
+
+- AI-Powered Insights: Analyze lead and bid patterns to uncover opportunities.
+
+- Growth Recommendations: Data-driven suggestions for targeting, messaging, and scaling.
+
+- Industry Intelligence: Identify opportunities within your service industry.
+
+- Connected Ecosystem: One platform connecting every marketing touchpoint.
 
 ### Leads Plus to Marketing Hub
+
 Start by controlling your leads and bids. Then expand into a full, connected growth ecosystem.
 
-1. Control: track leads and bids with Leads Plus.
-2. Train: feed data to Google Ads automatically.
-3. Expand: scale with Marketing Hub insights for social, paid media, and websites.
+- Control: track leads and bids with Leads Plus.
+
+- Train: feed data to Google Ads automatically.
+
+- Expand: scale with Marketing Hub insights for social, paid media, and websites.
 
 ### Understand What’s Working and What’s Not
+
 Every change you make on Google Ads, your website, or social media is tracked inside Marketing Hub, along with its real impact on your leads and revenue. No guessing. No disconnected data. Just clear insight into what is actually growing your business.
 
+### Landing Pages for One Service or One Ad
+
+A landing page is a single page with one job: get someone to call or fill out a form. It is a good fit when you are running ads for one service, or when you want to test something without changing your main website.
+
+- One page focused on one service or offer
+
+- A quote form and a call button
+
+- Can send leads straight to Leads Plus
+
+- $999 setup and $65/month hosting
+
 ### Paid Ad Management
+
 Running ads should not be stressful. Our Paid Ad Management service handles everything, from strategy and setup to ongoing optimization, so your business generates more qualified leads, wastes less spend, and focuses on what you do best.
 
 ### A Simple, Step-by-Step Approach
-1. **Campaign Strategy**: We create a tailored plan based on your business goals and ideal customers.
-2. **Setup & Launch**: Your campaigns are structured, targeted, and ready to attract high-quality leads.
-3. **Ad Creation & Testing**: We craft and test multiple ads to see what performs best.
-4. **Google Learns With Leads Plus**: Qualified data syncs with your advertising.
-5. **Ongoing Optimization**: We continually improve campaigns to lower costs and increase results.
-6. **Reporting & Insights**: Clear, simple reports keep you informed without the marketing jargon.
+
+-
+
+- Campaign Strategy: We create a tailored plan based on your business goals and ideal customers.
+
+-
+
+- Setup & Launch: Your campaigns are structured, targeted, and ready to attract high-quality leads.
+
+-
+
+- Ad Creation & Testing: We craft and test multiple ads to see what performs best.
+
+-
+
+- Google Learns With Leads Plus: Qualified data syncs with your advertising.
+
+-
+
+- Ongoing Optimization: We continually improve campaigns to lower costs and increase results.
+
+-
+
+- Reporting & Insights: Clear, simple reports keep you informed without the marketing jargon.
 
 ### This Service Is Right for You If
-- **You want more leads but do not have time to manage ads.**
-- **You want expert guidance without lifting a finger.**
-- **You want predictable ad performance and a lower cost per lead.**
-- **You want to focus on your business while we handle campaigns.**
 
-### Why Businesses Choose Paid Ad Management
-- **Save Time**: Focus on running your business, not managing ads.
-- **Increase Leads**: Attract more qualified calls and inquiries.
-- **Lower Cost Per Lead**: Our optimization reduces wasted spend.
-- **Trackable ROI**: Clear reports show exactly what your ads deliver.
-- **Expert Guidance**: Experienced professionals manage campaigns for you.
-- **Scalable Growth**: Campaigns are built to grow as your business grows.
+- You want more leads but do not have time to manage ads.: - You want expert guidance without lifting a finger.: - You want predictable ad performance and a lower cost per lead.: - You want to focus on your business while we handle campaigns.: ### Why Businesses Choose Paid Ad Management
+
+- Save Time: Focus on running your business, not managing ads.
+
+- Increase Leads: Attract more qualified calls and inquiries.
+
+- Lower Cost Per Lead: Our optimization reduces wasted spend.
+
+- Trackable ROI: Clear reports show exactly what your ads deliver.
+
+- Expert Guidance: Experienced professionals manage campaigns for you.
+
+- Scalable Growth: Campaigns are built to grow as your business grows.
+
+### Google-Certified Specialists
 
 ### Ads That Work, Without the Guesswork
+
 Our goal is simple: help service businesses generate leads they can count on. By managing every part of your campaigns, we reduce stress, improve performance, and give you a clear picture of your return on ad spend.
 
 ### Paid Ad Support
+
 Unlock the full power of paid ads on Google, Microsoft, and Meta, with expert support and training designed for service business owners.
 
 ### Google Ads Support
+
 Google Ads can be one of the most effective ways to grow a service business, but it is complex, constantly changing, and overwhelming on your own. We help you understand, manage, and optimize your campaigns, so you stop wasting money on clicks that do not convert and get measurable results instead.
 
 ### Comprehensive Ad Management
+
 Many owners launch campaigns only to discover they are targeting the wrong keywords, overpaying per click, or sending traffic to pages that do not convert. We handle keyword research, campaign setup, bid strategy, conversion tracking, and ongoing optimization, so your ads reach the right audience at the right time and turn clicks into customers.
 
 ### Personalized Training and Empowerment
+
 Want to run advertising in-house? Our tailored training walks you through Google Ads step by step, from the basics to advanced strategy. You will learn how to read performance data, adjust campaigns, improve Quality Score, and manage your account with confidence.
 
 ### Results-Driven, With Support When You Need It
-- **Results-Driven Strategies**: Too many ads launch with no way to measure success. We focus on the metrics that matter, including conversions, cost per lead, click-through rate, and ROI, and provide easy-to-read reports so you know exactly how your ad spend is performing.
-- **Dedicated Support**: Questions, strategy shifts, optimizations, and troubleshooting are part of any advertising journey. Whether you need a quick answer or help scaling, we offer responsive, reliable guidance so you never feel stuck.
+
+- Results-Driven Strategies: Too many ads launch with no way to measure success. We focus on the metrics that matter, including conversions, cost per lead, click-through rate, and ROI, and provide easy-to-read reports so you know exactly how your ad spend is performing.
+
+- Dedicated Support: Questions, strategy shifts, optimizations, and troubleshooting are part of any advertising journey. Whether you need a quick answer or help scaling, we offer responsive, reliable guidance so you never feel stuck.
 
 ### Marketing FAQ
 
-**Q: How much does Google Ads management cost at ATI?**
-A: Paid Ads Management has a $999 setup fee plus a monthly fee based on ad spend: $450/month for spend under $2,500 (dropping to $400 after 6 months), $750/month for $2,500 to $5,000 (dropping to $600), and $1,500/month above $5,000 (dropping to $1,200). Each plan includes one meeting per month.
+**How much does Google Ads management cost at ATI?**
 
-**Q: What is the difference between Paid Ad Management and Paid Ad Support?**
-A: Paid Ad Management is done for you: ATI builds, runs, and optimizes your campaigns. Paid Ad Support is advisory: you keep running your own ads while ATI reviews campaigns, audits tracking, recommends budget and keyword changes, and trains your team.
+Paid Ads Management has a $999 setup fee plus a monthly fee based on ad spend: $450/month for spend under $2,500 (dropping to $400 after 6 months), $750/month for $2,500 to $5,000 (dropping to $600), and $1,500/month above $5,000 (dropping to $1,200). Each plan includes one meeting per month.
 
-**Q: Which ad platforms do you work with?**
-A: Google Ads is the primary platform. Paid Ad Support also covers Microsoft Ads and Meta (Facebook and Instagram) ads.
+**What is the difference between Paid Ad Management and Paid Ad Support?**
 
-**Q: What is Marketing Hub?**
-A: Marketing Hub is ATI’s marketing software. It connects your website, social media, paid ads, and Leads Plus data in one dashboard, logs every marketing change, shows its impact on leads and revenue, and uses AI to recommend where to focus. It costs $299/month plus $999 onboarding.
+Paid Ad Management is done for you: ATI builds, runs, and optimizes your campaigns. Paid Ad Support is advisory: you keep running your own ads while ATI reviews campaigns, audits tracking, recommends budget and keyword changes, and trains your team.
 
-**Q: Are your specialists Google certified?**
-A: Yes. The team holds Google Ads Search, Google Ads Display, and Google Analytics conversion optimization certifications through Google Skillshop.
+**Which ad platforms do you work with?**
 
----
+Google Ads is the primary platform. Paid Ad Support also covers Microsoft Ads and Meta (Facebook and Instagram) ads.
+
+**What is Marketing Hub?**
+
+Marketing Hub is ATI’s marketing software. It connects your website, social media, paid ads, and Leads Plus data in one dashboard, logs every marketing change, shows its impact on leads and revenue, and uses AI to recommend where to focus. It costs $299/month plus $999 onboarding.
+
+**Are your specialists Google certified?**
+
+Yes. The team holds Google Ads Search, Google Ads Display, and Google Analytics conversion optimization certifications through Google Skillshop.
 
 ## Services
+
 URL: https://ati-businessessentials.com/services
 
-Leads Plus is the core system. These services support, enhance, and expand your growth, so every part of your business works together.
+**Services That Power Your Growth**
 
-**What services does ATI Business Essentials provide besides Leads Plus?** ATI Business Essentials provides four supporting services for contractors: safety portal (clearinghouse) compliance management for ISNetworld, Avetta, Veriforce and others; SiteDocs safety compliance software; OSHAWise and MSHAWise regulatory research platforms; and Fix My Site website repair, security, and maintenance plans.
+Websites are what we do most. We also track leads, run marketing, and handle safety compliance for contractors and service businesses.
 
-- **Safety Portal (Clearinghouse) Compliance**: We take compliance off your plate so you can focus on running your business. We manage your safety prequalification, protect your grades, and keep you approved in every major contractor portal, so you stay qualified, competitive, and ready to win more work.
-- **SiteDocs Safety Compliance Software**: Stop drowning in safety paperwork. SiteDocs streamlines tracking, improves accountability, and helps prevent incidents, so you can protect your team and keep projects moving.
-- **OSHA & MSHA Companions**: OSHAWise and MSHAWise give you instant access to regulations, interpretations, and case law in one easy-to-use compliance platform.
-- **Fix My Website**: Your website should work, not worry you. If it is broken, slow, hacked, or just needs expert care, we fix it quickly and reliably. Whether you are struggling with WordPress issues, need speed improvements, or want dedicated technical support, we have you covered.
+### What services does ATI Business Essentials provide?
+
+ATI Business Essentials builds and looks after websites for service businesses ($1,500 setup, then $300 per month). It also offers Leads Plus lead and bid tracking, marketing services, safety portal (clearinghouse) compliance management for ISNetworld, Avetta, Veriforce and others; SiteDocs safety compliance software; OSHAWise and MSHAWise regulatory research platforms; and Fix My Site website repair, security, and maintenance plans.
+
+- Websites: A custom website, a login to edit it yourself, and ongoing work to help you show up on Google and in AI search. One package: $1,500 setup and $300 a month.Learn more
+
+- Marketing: Marketing Hub software, landing pages, and Google Ads, either managed for you or with our guidance.Learn more
+
+- Leads Plus: Simple lead and bid tracking for companies that quote or bid before they win a job. A separate product that works with the website you already have.Learn more
+
+- Safety Portal (Clearinghouse) Compliance: We take compliance off your plate so you can focus on running your business. We manage your safety prequalification, protect your grades, and keep you approved in every major contractor portal, so you stay qualified, competitive, and ready to win more work.Learn more
+
+- SiteDocs Safety Compliance Software: Stop drowning in safety paperwork. SiteDocs streamlines tracking, improves accountability, and helps prevent incidents, so you can protect your team and keep projects moving.Learn more
+
+- OSHA & MSHA Companions: OSHAWise and MSHAWise give you instant access to regulations, interpretations, and case law in one easy-to-use compliance platform.Learn more
+
+- Fix My Website: Your website should work, not worry you. If it is broken, slow, hacked, or just needs expert care, we fix it quickly and reliably. Whether you are struggling with WordPress issues, need speed improvements, or want dedicated technical support, we have you covered.Learn more
 
 ### Subscriptions & Pricing
-Simple, transparent pricing for Leads Plus and marketing, built to help you get more leads and close more jobs.
 
----
+Clear prices for websites, Leads Plus, and marketing.
 
 ## Safety Portal Compliance
 URL: https://ati-businessessentials.com/safety-portal-maintenance
@@ -475,85 +975,172 @@ A: WordPress is the specialty. ATI also handles hosting and domain migrations an
 ---
 
 ## Pricing
+
 URL: https://ati-businessessentials.com/pricing
 
-Leads Plus, Marketing Hub, and managed ads, built to help you get more leads and close more jobs. Bundle Leads Plus with Ad Management to save over 10%.
+**Simple, Transparent Pricing**
 
-**How much does Leads Plus cost?** Leads Plus costs $299 per month with a website connection, or $349 per month with website and call tracking, plus a one-time $699 onboarding fee. Marketing Hub is $299 per month plus $999 onboarding. Google Ads management is a $999 setup plus $450 to $1,500 per month depending on ad spend, and the monthly fee drops after 6 months.
+A website for your business is $1,500 to set up and $300 a month. Prices for everything else we offer are below too.
+
+### How much does a website cost?
+
+A website from ATI Business Essentials costs $1,500 to set up and $300 per month, which includes ongoing search work, your admin login, and monthly reports. Leads Plus starts at $299 per month plus $699 onboarding. Marketing Hub is $299 per month plus $999 onboarding. Google Ads management is $999 setup plus $450 to $1,500 per month depending on ad spend.
+
+### Plans & Packages
+
+### Websites
+
+- Website Package: A custom website, your own admin login, and ongoing search work, all in one package.
+
+- Setup (one time): $1,500.
+Design, writing, and launch of your new website, including moving your current domain over.
+
+- Monthly: $300/month.
+Ongoing SEO, GEO, and AEO work, your admin login, and a report every month.
+
+- What Is Included: One package, no tiers, and no long-term contract.
+
+- Custom design and all the writing
+
+- Ongoing SEO, GEO, and AEO work
+
+- Your own login to edit the site
+
+- A report every month
+
+See the website package
 
 ### Leads Plus Subscription Plans
-- **Leads Plus + Website Connection**: Access to Leads Plus (online version), unlimited users, website form connection.
-  - Onboarding: $699 (Includes unlimited edits and modifications discussed at onboarding.)
-  - Subscription: $299/month (Online Leads Plus platform with unlimited users and a connection to your website. Up to 3 edits per month after implementation.)
-  - Over 10% discount when bundled with Ad Management.
-- **Leads Plus + Website + Call Connection**: Everything in the website plan plus call connection to track phone leads.
-  - Onboarding: $699 (Includes unlimited edits and modifications discussed at onboarding.)
-  - Subscription: $349/month (Online Leads Plus platform with unlimited users and connections to your website and calls. Up to 3 edits per month after implementation.)
-  - Over 10% discount when bundled with Ad Management.
+
+- Leads Plus + Website Connection: Access to Leads Plus (online version), unlimited users, website form connection.
+Over 10% discount when bundled with Ad Management.
+
+- Onboarding: $699.
+Includes unlimited edits and modifications discussed at onboarding.
+
+- Subscription: $299/month.
+Online Leads Plus platform with unlimited users and a connection to your website. Up to 3 edits per month after implementation.
+
+- Leads Plus + Website + Call Connection: Everything in the website plan plus call connection to track phone leads.
+Over 10% discount when bundled with Ad Management.
+
+- Onboarding: $699.
+Includes unlimited edits and modifications discussed at onboarding.
+
+- Subscription: $349/month.
+Online Leads Plus platform with unlimited users and connections to your website and calls. Up to 3 edits per month after implementation.
 
 ### Marketing Plans
-- **Marketing Hub**: Access to Marketing Hub (online version), unlimited users, with website, social media, paid ads, and Leads Plus connections.
-  - Onboarding: $999 (Connecting all data and analytics from your website, social media, paid ads, and Leads Plus.)
-  - Subscription: $299/month (Online Marketing Hub platform with unlimited users.)
-- **Paid Ads Management**: Account and ad setup, then monthly management with one meeting per month. Pricing drops at 6 months.
-  - Tier A (ad spend under $2,500): $999 setup + $450/month (Drops to $400/month after 6 months.)
-  - Tier B ($2,500 to $5,000): $999 setup + $750/month (Drops to $600/month after 6 months.)
-  - Tier C ($5,000+): $999 setup + $1,500/month (Drops to $1,200/month after 6 months.)
-  - Over 10% discount when bundled with Leads Plus.
 
-### Add-Ons
-- **Landing Page Development**: An independent landing page that sends leads to Leads Plus. An alternative to connecting your website.
-  - Setup: $999
-  - Hosting: $65/month
-- **Website Development & Hosting**: Simple, reliable website development and hosting. Built to perform, easy to manage, and designed to grow with your business.
-  - Setup: $2,999
-  - Hosting: $65/month
+- Marketing Hub: Access to Marketing Hub (online version), unlimited users, with website, social media, paid ads, and Leads Plus connections.
+
+- Onboarding: $999.
+Connecting all data and analytics from your website, social media, paid ads, and Leads Plus.
+
+- Subscription: $299/month.
+Online Marketing Hub platform with unlimited users.
+
+- Landing Page Development: An independent landing page that sends leads to Leads Plus. A good fit for ads or a single service.
+
+- Setup: $999.
+
+- Hosting: $65/month.
+
+- Paid Ads Management: Account and ad setup, then monthly management with one meeting per month. Pricing drops at 6 months.
+Over 10% discount when bundled with Leads Plus.
+
+- Tier A (ad spend under $2,500): $999 setup + $450/month.
+Drops to $400/month after 6 months.
+
+- Tier B ($2,500 to $5,000): $999 setup + $750/month.
+Drops to $600/month after 6 months.
+
+- Tier C ($5,000+): $999 setup + $1,500/month.
+Drops to $1,200/month after 6 months.
 
 ### Pricing FAQ
 
-**Q: Are there long-term contracts?**
-A: No. ATI Business Essentials does not require long-term contracts.
+**What does the $300 a month for a website include?**
 
-**Q: How do I get the bundle discount?**
-A: Combine a Leads Plus plan with Paid Ads Management. Both are discounted by over 10% when bundled.
+Ongoing SEO, GEO, and AEO work so customers can find you on Google and in AI search tools, access to your own admin area, and a report every month.
 
-**Q: What counts as an edit or modification?**
-A: Changes to your Leads Plus setup after launch, such as adding a form, a field, a job type, or a call source. Each plan includes up to 3 per month, and onboarding includes unlimited edits discussed during setup.
+**Are there long-term contracts?**
 
-**Q: Why does Ads Management pricing depend on ad spend?**
-A: Larger budgets mean more campaigns, keywords, and testing to manage. The tiers match the management workload, and every tier drops in price after 6 months once campaigns are optimized.
+No. ATI Business Essentials does not require long-term contracts.
 
----
+**How do I get the bundle discount?**
+
+Combine a Leads Plus plan with Paid Ads Management. Both are discounted by over 10% when bundled.
+
+**What counts as an edit or modification?**
+
+Changes to your Leads Plus setup after launch, such as adding a form, a field, a job type, or a call source. Each plan includes up to 3 per month, and onboarding includes unlimited edits discussed during setup.
+
+**Why does Ads Management pricing depend on ad spend?**
+
+Larger budgets mean more campaigns, keywords, and testing to manage. The tiers match the management workload, and every tier drops in price after 6 months once campaigns are optimized.
 
 ## About ATI Business Essentials
+
 URL: https://ati-businessessentials.com/about
 
-We help service businesses take control of their leads, track their bids, and grow with smarter Google Ads, all with tools that are actually simple to use.
+**About ATI Business Essentials**
 
-**Who is ATI Business Essentials?** ATI Business Essentials, LLC is a marketing and software company in Arvada, Colorado, and a wholly owned subsidiary of ATI Products, LLC. It builds Leads Plus and Marketing Hub, manages Google Ads, and provides safety compliance and website services for service businesses across the United States. It was founded by Darren Franz and Sabra Starr.
+We build websites that help service businesses get found and get more work, with tools that are actually simple to use.
+
+### Who is ATI Business Essentials?
+
+ATI Business Essentials, LLC is a website and software company in Arvada, Colorado, and a wholly owned subsidiary of ATI Products, LLC. It builds and looks after websites for service businesses across the United States, and also offers Leads Plus, Marketing Hub, Google Ads management, and safety compliance services. It was founded by Darren Franz and Sabra Starr.
 
 ### What We Stand For
-- **Simplicity**: We build tools that service businesses can actually use, without a training manual.
-- **Service Industry Focus**: We only work with businesses that run on bids and estimates.
-- **Results First**: Every feature exists to help you close more jobs and waste less money.
-- **Transparency**: Clear reporting, honest strategy, and no long-term contracts.
+
+- Simplicity: We build tools that service businesses can actually use, without a training manual.
+
+- Service Industry Focus: We only work with businesses that run on bids and estimates.
+
+- Results First: Every feature exists to help you close more jobs and waste less money.
+
+- Transparency: Clear reporting, honest strategy, and no long-term contracts.
 
 ### Why We Built Leads Plus
+
 We watched service business owners struggle with bloated CRMs, disconnected marketing, and Google Ads that sent junk leads. So we built a simpler way: a focused lead and bid tracking system that makes Google smarter over time.
 
 ### Meet the Founding Partners
-- **Darren Franz** (Founding Partner): Darren built the company with a clear vision: create a simple, results-driven system that helps service businesses grow. With years of hands-on experience alongside contractors and business owners, he understands what it takes to generate consistent, qualified work. His focus is strategy, long-term relationships, and systems that scale.
-- **Sabra Starr** (Founding Partner): Sabra leads development and day-to-day execution of the platform, including the creation of Marketing Hub and the systems that support client growth. She works directly with business owners to capture leads, manage marketing, and turn opportunities into consistent work. Her focus is simple, organized tools that make marketing easier and more effective.
+
+- Darren Franz: Founding Partner
+Darren built the company with a clear vision: create a simple, results-driven system that helps service businesses grow. With years of hands-on experience alongside contractors and business owners, he understands what it takes to generate consistent, qualified work. His focus is strategy, long-term relationships, and systems that scale.
+
+- Sabra Starr: Founding Partner
+Sabra leads development and day-to-day execution of the platform, including the creation of Marketing Hub and the systems that support client growth. She works directly with business owners to capture leads, manage marketing, and turn opportunities into consistent work. Her focus is simple, organized tools that make marketing easier and more effective.
+
+### Google Certifications
 
 ### Why Choose Us?
-- **Built for Service Businesses**: We understand how contractors and home service companies grow: through steady, qualified jobs, not vanity metrics.
-- **Simplicity Over Complexity**: No bloated marketing packages. Just a focused lead system designed to generate real opportunities.
-- **Data-Driven Improvement**: Our system sends real lead data back into Google to continuously optimize performance.
-- **Clear Visibility**: With the optional Marketing Hub, you see all your marketing activity in one simple, organized place.
-- **Results That Matter**: We measure success by qualified leads and booked work, not impressions or clicks.
-- **Part of ATI Products, LLC**: A sister company to ATI Construction Products, maker of AdjustaStairs™, so we know the jobsite as well as the marketing.
 
----
+- Built for Service Businesses: We understand how contractors and home service companies grow: through steady, qualified jobs, not vanity metrics.
+
+- Simplicity Over Complexity: No bloated packages. One website package at one price, and tools you can use without training.
+
+- Data-Driven Improvement: We work on your website every month based on what the numbers show, and tell you what we did.
+
+- Clear Visibility: With the optional Marketing Hub, you see all your marketing activity in one simple, organized place.
+
+- Results That Matter: We measure success by qualified leads and booked work, not impressions or clicks.
+
+- Part of ATI Products, LLC: A sister company to ATI Construction Products, maker of AdjustaStairs™, so we know the jobsite as well as the marketing.
+
+### Ready to Take Control of Your Business?
+
+Get a free strategy call. See how ATI Business Essentials can improve your business.
+
+- (800) 360-6115
+
+- Book a time on our calendar
+
+- Based in Arvada, Colorado. Serving service businesses nationwide.
+
+Last updated September 30, 2026 by the ATI Business Essentials team
 
 ## Contact Us
 URL: https://ati-businessessentials.com/contact
